@@ -29,7 +29,7 @@ export function LegalPage({
       </div>
       <Section id="body" className="bg-paper pt-0 text-ink md:pt-0" innerClassName="flex flex-wrap items-start gap-6">
         <aside className="w-full flex-[1_1_280px] self-stretch">
-          <nav aria-label="Contents" className="rounded-[26px] bg-ink p-6 text-paper md:rounded-[28px] md:p-7 lg:sticky lg:top-6">
+          <nav aria-label="Contents" className="rounded-[26px] bg-ink p-6 text-paper md:rounded-[28px] md:p-7 lg:sticky lg:top-28">
             <div className="mb-3 font-display text-[20px] font-bold">Contents</div>
             {sections.map((s, i) => (
               <a key={s.h} href={`#l${i}`} className="flex gap-3 border-t border-line py-3 text-[15.5px] text-paper no-underline">
@@ -42,7 +42,7 @@ export function LegalPage({
         </aside>
         <div className="flex w-full flex-[2.4_1_640px] flex-col gap-4 md:gap-[18px]">
           {sections.map((s, i) => (
-            <section key={s.h} id={`l${i}`} className="scroll-mt-6 rounded-[26px] bg-white p-6 md:rounded-[30px] md:p-11">
+            <section key={s.h} id={`l${i}`} className="scroll-mt-28 rounded-[26px] bg-white p-6 md:rounded-[30px] md:p-11">
               <div className="mb-3.5 flex items-baseline gap-[18px]">
                 <span className="font-display text-[17px] font-bold text-green">0{i + 1}</span>
                 <h2 className="m-0 font-display text-[clamp(26px,2.6vw,34px)] tracking-[-0.025em]">{s.h}</h2>

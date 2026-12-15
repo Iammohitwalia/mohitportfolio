@@ -3,6 +3,13 @@ export const UPWORK = "https://www.upwork.com/freelancers/~013acada4d2ae1f464";
 export const INTRO =
   "I design and build web apps, AI solutions and automation systems that help businesses grow faster and work smarter.";
 
+export const CONTACT = {
+  phone: "+91 70186 29215",
+  phoneHref: "tel:+917018629215",
+  email: "mohitwalii67@gmail.com",
+  emailHref: "mailto:mohitwalii67@gmail.com",
+};
+
 export const SITE_URL = "https://ckip.vercel.app";
 
 export const NAV = [
@@ -188,3 +195,8 @@ export const VERSIONS = [
 ] as const;
 
 export type VersionId = (typeof VERSIONS)[number]["id"];
+
+export const ALL_REVIEWS = [
+  { quote: FEATURED_REVIEW.quote, job: FEATURED_REVIEW.job, rating: FEATURED_REVIEW.rating },
+  ...REVIEWS,
+];

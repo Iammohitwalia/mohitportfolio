@@ -59,9 +59,10 @@ Switch between the three homepage designs with the **Design** links next to the 
 
 - Three homepage designs sharing one data layer
 - Fully responsive: desktop, tablet and mobile, with a mobile menu
+- Motion: sticky header that blurs on scroll, Lenis smooth scrolling, scroll-reveal on every section, running tech marquees, typing headlines on the homepages, and a swipeable testimonial slider. All of it switches off when the visitor prefers reduced motion
 - Static generation for every page, including 10 service pages and 12 blog posts
 - Services list with category filter and search; blog with category filter
-- Contact form that opens WhatsApp with the enquiry filled in. Nothing is stored on the site, and no phone number or email is shown on any page
+- Contact form that opens WhatsApp with the enquiry filled in. Nothing is stored on the site. Phone and email are listed on the Contact page and in the footer
 - SEO: metadata, Open Graph and Twitter cards, `sitemap.xml`, `robots.txt`
 - App icons: favicon, SVG icon, Apple touch icon, and a web app manifest
 - No tracking cookies and no analytics
@@ -71,6 +72,7 @@ Switch between the three homepage designs with the **Design** links next to the 
 - [Next.js 16](https://nextjs.org/docs) (App Router, static generation)
 - React 19 and TypeScript
 - Tailwind CSS 4
+- [Lenis](https://lenis.darkroom.engineering) for smooth scrolling; the reveal, marquee, typing and slider effects are small in-repo components (`src/components/scroll-effects.tsx`, `marquee.tsx`, `typing.tsx`, `slider.tsx`)
 - Fonts through `@fontsource-variable` (Space Grotesk, Inter), self-hosted
 - Deployed on [Vercel](https://vercel.com)
 
@@ -108,7 +110,7 @@ scripts/
 - **Services and blog posts:** `src/content/services.json` and `src/content/posts.json`
 - **FAQ answers:** `src/lib/content.ts`
 - **Privacy and terms:** `src/content/legal.json`
-- **Upwork link:** `UPWORK` in `src/lib/data.ts`
+- **Upwork link, phone and email:** `UPWORK` and `CONTACT` in `src/lib/data.ts`
 
 ## Deployment
 

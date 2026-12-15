@@ -1,10 +1,9 @@
 import Image from "next/image";
 import {
-  FEATURED_REVIEW,
+  ALL_REVIEWS,
   INTRO,
   PILLARS,
   PROJECTS,
-  REVIEWS,
   SERVICES,
   STATS,
   STEPS,
@@ -13,15 +12,21 @@ import {
 import { Btn, Eyebrow, Section } from "@/components/ui";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { Typing } from "@/components/typing";
+import { Marquee } from "@/components/marquee";
+import { Slider } from "@/components/slider";
 
 const BAND = ["Web apps", "AI solutions", "Automation", "Online stores", "API integration"];
 
 function Hero() {
   return (
+    <>
+    <SiteHeader variant="bigtype" />
     <div id="top" className="bg-ink text-paper">
-      <SiteHeader variant="bigtype" />
-      <main className="px-5 pb-0 pt-6 text-center md:px-[5%] md:pt-10">
-        <p className="m-0 font-display text-[20px] md:text-[26px]">Hi, I&rsquo;m Mohit. Full stack developer.</p>
+      <main className="hero-in px-5 pb-0 pt-6 text-center md:px-[5%] md:pt-10">
+        <p className="m-0 font-display text-[20px] md:text-[26px]">
+          Hi, I&rsquo;m Mohit. <Typing words={["Full stack developer.", "Next.js engineer.", "AI automation builder."]} />
+        </p>
         <h1 className="m-0 mt-2 font-display text-[clamp(44px,11.5vw,156px)] font-bold uppercase leading-[0.92] tracking-[-0.04em] text-lime md:text-[clamp(48px,10.5vw,156px)]">
           Build &amp; scale
         </h1>
@@ -51,12 +56,18 @@ function Hero() {
           </dl>
         </div>
       </main>
-      <div className="flex flex-wrap justify-center gap-x-8 gap-y-1.5 bg-lime px-5 py-4 font-display text-[14px] font-semibold uppercase tracking-[0.04em] text-ink md:text-[16px]">
-        {BAND.map((b) => (
-          <span key={b} className="whitespace-nowrap">{b}</span>
-        ))}
+      <div aria-hidden="true" className="bg-lime py-4 font-display text-[14px] font-semibold uppercase tracking-[0.04em] text-ink md:text-[16px]">
+        <Marquee seconds={30}>
+          {BAND.map((b) => (
+            <span key={b} className="flex items-center gap-x-10 whitespace-nowrap md:gap-x-[60px]">
+              {b}
+              <span>✦</span>
+            </span>
+          ))}
+        </Marquee>
       </div>
     </div>
+    </>
   );
 }
 
@@ -161,14 +172,14 @@ function Testimonials() {
       <h2 className="m-0 mb-10 font-display text-[clamp(44px,9vw,128px)] font-bold uppercase leading-[0.95] tracking-[-0.04em] md:mb-14">
         Kind <span className="text-lime">words</span>
       </h2>
-      <div className="grid grid-cols-1 gap-4 md:grid-cols-3 md:gap-5">
-        {[{ quote: FEATURED_REVIEW.quote, job: FEATURED_REVIEW.job, rating: FEATURED_REVIEW.rating }, ...REVIEWS.slice(0, 2)].map((r, i) => (
-          <figure key={r.quote} className={`m-0 flex flex-col justify-between gap-5 rounded-[24px] border-[1.5px] border-lime p-6 md:rounded-[28px] ${i === 0 ? "md:col-span-3 md:p-10" : ""}`}>
+      <Slider label="Client reviews" tone="dark">
+        {ALL_REVIEWS.map((r) => (
+          <figure key={r.quote} className="m-0 flex w-full flex-col justify-between gap-5 rounded-[24px] border-[1.5px] border-lime p-6 md:rounded-[28px] md:p-8">
             <figcaption className="text-[13.5px] text-lime">★★★★★ {r.rating} · {r.job}</figcaption>
-            <blockquote className={`m-0 font-display leading-[1.3] ${i === 0 ? "text-[21px] md:text-[clamp(24px,2.8vw,38px)]" : "text-[20px] md:text-[24px]"}`}>“{r.quote}”</blockquote>
+            <blockquote className={`m-0 font-display leading-[1.3] ${r.quote.length > 120 ? "text-[19px] md:text-[21px]" : "text-[22px] md:text-[26px]"}`}>“{r.quote}”</blockquote>
           </figure>
         ))}
-      </div>
+      </Slider>
     </Section>
   );
 }

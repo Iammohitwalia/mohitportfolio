@@ -151,7 +151,7 @@ export function Section({
         className,
       )}
     >
-      <div className={cx("mx-auto w-full max-w-[1200px]", innerClassName)}>
+      <div data-reveal-group className={cx("mx-auto w-full max-w-[1200px]", innerClassName)}>
         {children}
       </div>
     </section>

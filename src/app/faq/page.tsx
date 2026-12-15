@@ -42,7 +42,7 @@ export default function Page() {
         return (
           <Section key={g} id={`q${gi}`} className={dark ? "bg-ink text-paper" : "bg-white text-ink"} innerClassName="flex flex-wrap gap-8 md:gap-10">
             <div className="flex-[1_1_280px]">
-              <div className="lg:sticky lg:top-6">
+              <div className="lg:sticky lg:top-28">
                 <Eyebrow className={dark ? "text-lime" : "text-green"}>0{gi + 1}</Eyebrow>
                 <H2 className="text-[34px] md:text-[clamp(34px,3.6vw,52px)]">{g}</H2>
                 <p className={`mb-0 mt-4 text-[16px] ${dark ? "text-[#b9bfb6]" : "text-body"}`}>{items.length} questions</p>

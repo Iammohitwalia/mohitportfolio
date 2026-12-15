@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { FAQ_CONTACT } from "@/lib/content";
-import { UPWORK } from "@/lib/data";
+import { CONTACT, UPWORK } from "@/lib/data";
 import { Btn, Eyebrow, H2, Section, cx } from "@/components/ui";
 import { FaqList, InnerPage, Mark, PageHero, SectionHead } from "@/components/inner";
 import { ContactForm } from "@/components/contact-form";
@@ -11,11 +11,13 @@ export const metadata: Metadata = {
   description: "Start a freelance project, SaaS build, AI solution, automation, or technical consulting engagement with Mohit Walia.",
 };
 
-const INFO = [
-  ["Location", "Himachal Pradesh, India", "bg-ink text-paper"],
+const INFO: [string, string, string, string?][] = [
+  ["Phone / WhatsApp", CONTACT.phone, "bg-ink text-paper", CONTACT.phoneHref],
+  ["Email", CONTACT.email, "bg-lime text-ink", CONTACT.emailHref],
+  ["Location", "Himachal Pradesh, India", "bg-white text-ink"],
   ["Time zone", "IST (UTC +5:30)", "bg-soft text-ink"],
   ["Response time", "Usually within 24 hours", "bg-white text-ink"],
-  ["Availability", "Available for new projects", "bg-lime text-ink"],
+  ["Availability", "Available for new projects", "bg-soft text-ink"],
 ];
 const WHAT = [
   ["Freelance projects", "A scoped release for a site, product, or feature, with a clear first version."],
@@ -39,10 +41,12 @@ export default function Page() {
         buttons={<><Btn href={UPWORK} tone="ink">Chat with me on Upwork</Btn><Btn href="#form" tone="outline-ink">Fill the form</Btn></>}
         below={
           <dl className="m-0 grid grid-cols-1 gap-3 sm:grid-cols-2 md:gap-4">
-            {INFO.map(([a, b, c]) => (
-              <div key={a} className={cx("rounded-[22px] px-5 py-5 md:rounded-3xl md:px-6", c)}>
+            {INFO.map(([a, b, c, href]) => (
+              <div key={a} className={cx("min-w-0 rounded-[22px] px-5 py-5 md:rounded-3xl md:px-6", c)}>
                 <dt className="text-[13px] opacity-70">{a}</dt>
-                <dd className="m-0 mt-1.5 font-display text-[19px] font-bold leading-[1.2] md:text-[20px]">{b}</dd>
+                <dd className="m-0 mt-1.5 break-words font-display text-[19px] font-bold leading-[1.2] md:text-[20px]">
+                  {href ? <a href={href} className="text-inherit no-underline hover:underline">{b}</a> : b}
+                </dd>
               </div>
             ))}
           </dl>

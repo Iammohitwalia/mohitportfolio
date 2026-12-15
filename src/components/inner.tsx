@@ -19,9 +19,8 @@ export const PALETTE = [
 export function InnerPage({ active, children }: { active?: string; children: ReactNode }) {
   return (
     <>
-      <div id="top" className="bg-paper text-ink">
-        <SiteHeader variant="bento" active={active} />
-      </div>
+      <SiteHeader variant="bento" active={active} />
+      <span id="top" />
       {children}
       <BigCta />
       <SiteFooter current="bento" tone="deep" />

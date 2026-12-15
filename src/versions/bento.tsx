@@ -1,10 +1,9 @@
 import Image from "next/image";
 import {
-  FEATURED_REVIEW,
+  ALL_REVIEWS,
   INTRO,
   PILLARS,
   PROJECTS,
-  REVIEWS,
   SERVICES,
   STEPS,
   TECH,
@@ -13,6 +12,9 @@ import {
 import { Btn, Eyebrow, H2, Section, Tags, cx } from "@/components/ui";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { Typing } from "@/components/typing";
+import { Marquee } from "@/components/marquee";
+import { Slider } from "@/components/slider";
 
 const BENTO_CARDS = [
   { span: "sm:col-span-2", bg: "bg-card2", fg: "text-paper", ac: "text-lime" },
@@ -27,8 +29,9 @@ const BENTO_CARDS = [
 
 function Hero() {
   return (
+    <>
+    <SiteHeader variant="bento" />
     <div id="top" className="flex flex-col bg-paper text-ink">
-      <SiteHeader variant="bento" />
       <main className="flex flex-wrap gap-3.5 px-5 pb-8 pt-1 md:gap-5 md:px-[5%]">
         <section className="flex min-w-0 flex-[999_1_620px] flex-col gap-3.5 md:gap-5">
           <div className="flex flex-1 flex-col justify-between gap-5 rounded-[28px] bg-white p-6 md:gap-7 md:rounded-[32px] md:p-[clamp(24px,4vw,56px)]">
@@ -37,7 +40,9 @@ function Hero() {
             </span>
             <h1 className="m-0 font-display text-[44px] leading-[1.02] tracking-[-0.035em] md:text-[clamp(44px,6.4vw,92px)] md:leading-none">
               I turn ideas into{" "}
-              <span className="rounded-[10px] bg-lime px-2 md:rounded-[14px] md:px-3">working</span>{" "}
+              <span className="rounded-[10px] bg-lime px-2 md:rounded-[14px] md:px-3">
+                <Typing words={["working", "scalable", "reliable", "automated"]} />
+              </span>{" "}
               products.
             </h1>
             <div className="flex flex-wrap items-end justify-between gap-5">
@@ -94,21 +99,21 @@ function Hero() {
         </section>
       </main>
     </div>
+    </>
   );
 }
 
 function TechStrip() {
   return (
-    <div
-      aria-hidden="true"
-      className="flex flex-wrap justify-center gap-y-1.5 bg-ink px-5 py-[18px] font-display text-[16px] font-medium text-paper md:gap-y-2 md:px-[5%] md:py-5 md:text-[18px]"
-    >
-      {TECH.slice(0, 8).map((t) => (
-        <span key={t} className="whitespace-nowrap">
-          {t}
-          <span className="mx-3 text-lime md:ml-[30px] md:mr-[30px]">✦</span>
-        </span>
-      ))}
+    <div aria-hidden="true" className="bg-ink py-[18px] font-display text-[16px] font-medium text-paper md:py-5 md:text-[18px]">
+      <Marquee seconds={45}>
+        {TECH.map((t) => (
+          <span key={t} className="flex items-center gap-x-10 whitespace-nowrap md:gap-x-[60px]">
+            {t}
+            <span className="text-lime">✦</span>
+          </span>
+        ))}
+      </Marquee>
     </div>
   );
 }
@@ -278,6 +283,7 @@ function Process() {
 }
 
 function Testimonials() {
+  const looks = ["bg-ink text-paper", "bg-lime text-ink", "bg-paper text-ink", "bg-soft text-ink"];
   return (
     <Section id="testimonials" className="bg-white text-ink">
       <div className="mb-7 flex flex-wrap items-end justify-between gap-5 md:mb-10">
@@ -287,31 +293,15 @@ function Testimonials() {
         </div>
         <div className="text-[15px] text-body">Reviews from completed Upwork contracts</div>
       </div>
-      <div className="flex flex-wrap gap-3 md:gap-[18px]">
-        <figure className="m-0 flex flex-[2_1_420px] flex-col justify-between gap-5 rounded-3xl bg-ink p-6 text-paper md:gap-7 md:rounded-[32px] md:p-[clamp(26px,3.5vw,48px)]">
-          <figcaption className="text-[14px] text-lime md:text-[15px]">
-            ★★★★★ {FEATURED_REVIEW.rating} · {FEATURED_REVIEW.job}
-          </figcaption>
-          <blockquote className="m-0 font-display text-[21px] leading-[1.3] md:text-[clamp(21px,2.3vw,30px)]">
-            “{FEATURED_REVIEW.quote}”
-          </blockquote>
-        </figure>
-        <div className="flex flex-[1_1_280px] flex-col gap-3 md:gap-[18px]">
-          {REVIEWS.slice(0, 2).map((r, i) => (
-            <figure
-              key={r.quote}
-              className={cx(
-                "m-0 flex flex-1 flex-col justify-between gap-3.5 rounded-3xl p-[22px] md:rounded-[28px] md:p-[26px]",
-                i === 0 ? "bg-lime" : "bg-paper",
-              )}
-            >
-              <figcaption className="text-[13.5px] md:text-[14px]">★★★★★ {r.rating}</figcaption>
-              <blockquote className="m-0 font-display text-[20px] leading-[1.3] md:text-[22px]">“{r.quote}”</blockquote>
-              <span className="text-[13px] opacity-70">{r.job}</span>
-            </figure>
-          ))}
-        </div>
-      </div>
+      <Slider label="Client reviews" tone="light">
+        {ALL_REVIEWS.map((r, i) => (
+          <figure key={r.quote} className={cx("m-0 flex w-full flex-col justify-between gap-6 rounded-3xl p-6 md:rounded-[28px] md:p-8", looks[i % 4])}>
+            <figcaption className={cx("text-[14px]", i === 0 ? "text-lime" : "")}>★★★★★ {r.rating}</figcaption>
+            <blockquote className={cx("m-0 font-display leading-[1.3]", r.quote.length > 120 ? "text-[19px] md:text-[21px]" : "text-[22px] md:text-[26px]")}>“{r.quote}”</blockquote>
+            <span className="text-[13px] opacity-70">{r.job}</span>
+          </figure>
+        ))}
+      </Slider>
     </Section>
   );
 }

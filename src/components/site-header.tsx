@@ -11,6 +11,7 @@ const THEME: Record<
   Variant,
   {
     wrap: string;
+    stuck: string;
     nav: string;
     cta: "ink" | "lime" | "paper";
     menuBtn: string;
@@ -20,7 +21,8 @@ const THEME: Record<
   }
 > = {
   bento: {
-    wrap: "text-ink",
+    wrap: "bg-paper text-ink",
+    stuck: "bg-paper/85 shadow-[0_10px_30px_-12px_rgba(17,19,17,.25)] backdrop-blur-md",
     nav: "rounded-full border border-[#dee1d6] bg-white px-7",
     cta: "ink",
     menuBtn: "bg-ink",
@@ -29,7 +31,8 @@ const THEME: Record<
     link: "border-[#dee1d6]",
   },
   spotlight: {
-    wrap: "text-paper border-b border-line",
+    wrap: "bg-ink text-paper border-b border-line",
+    stuck: "bg-ink/85 shadow-[0_10px_30px_-12px_rgba(0,0,0,.6)] backdrop-blur-md",
     nav: "",
     cta: "lime",
     menuBtn: "border border-[#3a3f3a] bg-transparent",
@@ -38,7 +41,8 @@ const THEME: Record<
     link: "border-line",
   },
   bigtype: {
-    wrap: "text-paper",
+    wrap: "bg-ink text-paper",
+    stuck: "bg-ink/85 shadow-[0_10px_30px_-12px_rgba(0,0,0,.6)] backdrop-blur-md",
     nav: "",
     cta: "paper",
     menuBtn: "bg-lime",
@@ -50,7 +54,15 @@ const THEME: Record<
 
 export function SiteHeader({ variant, active }: { variant: Variant; active?: string }) {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const t = THEME[variant];
+
+  useEffect(() => {
+    const on = () => setScrolled(window.scrollY > 24);
+    on();
+    window.addEventListener("scroll", on, { passive: true });
+    return () => window.removeEventListener("scroll", on);
+  }, []);
 
   useEffect(() => {
     if (!open) return;
@@ -60,8 +72,19 @@ export function SiteHeader({ variant, active }: { variant: Variant; active?: str
   }, [open]);
 
   return (
-    <div className={cx("px-5 md:px-[5%]", t.wrap)}>
-      <header className="flex items-center justify-between gap-4 py-3 md:py-[22px]">
+    <div
+      className={cx(
+        "sticky top-0 z-50 px-5 transition-[background-color,box-shadow] duration-300 md:px-[5%]",
+        t.wrap,
+        scrolled && t.stuck,
+      )}
+    >
+      <header
+        className={cx(
+          "flex items-center justify-between gap-4 py-3 transition-[padding] duration-300",
+          scrolled ? "md:py-3" : "md:py-[22px]",
+        )}
+      >
         <Logo />
         <nav aria-label="Main" className={cx("hidden gap-x-7 text-[15px] font-medium md:flex", t.nav)}>
           {NAV.map((n) => (
@@ -110,7 +133,7 @@ export function SiteHeader({ variant, active }: { variant: Variant; active?: str
       {open && (
         <div
           id="mobile-menu"
-          className={cx("mb-4 rounded-3xl p-5 md:hidden", t.panel)}
+          className={cx("mb-4 max-h-[calc(100vh-96px)] overflow-y-auto rounded-3xl p-5 md:hidden", t.panel)}
         >
           <nav aria-label="Mobile" className="flex flex-col">
             {NAV.map((n) => (

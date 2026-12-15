@@ -43,7 +43,7 @@ export default async function Page({ params }: Props) {
     if (l.startsWith("#### ")) {
       flush();
       heads.push(l.slice(5));
-      blocks.push(<h2 key={`h${heads.length}`} id={`s${heads.length}`} className="mb-3.5 mt-10 scroll-mt-6 font-display text-[clamp(26px,2.6vw,34px)] leading-[1.15] tracking-[-0.025em] md:mt-11">{l.slice(5)}</h2>);
+      blocks.push(<h2 key={`h${heads.length}`} id={`s${heads.length}`} className="mb-3.5 mt-10 scroll-mt-28 font-display text-[clamp(26px,2.6vw,34px)] leading-[1.15] tracking-[-0.025em] md:mt-11">{l.slice(5)}</h2>);
     } else if (l.startsWith("- ")) bullets.push(l.slice(2));
     else {
       flush();
@@ -79,7 +79,7 @@ export default async function Page({ params }: Props) {
             <Chip>{post.category}</Chip>
           </div>
         </article>
-        <aside className="flex flex-[1_1_300px] flex-col gap-5 lg:sticky lg:top-6">
+        <aside className="flex flex-[1_1_300px] flex-col gap-5 lg:sticky lg:top-28">
           {heads.length > 0 && (
             <nav aria-label="On this page" className="rounded-[26px] bg-ink p-6 text-paper md:rounded-[28px] md:p-7">
               <div className="mb-3.5 font-display text-[20px] font-bold">On this page</div>

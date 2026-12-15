@@ -3,6 +3,7 @@ import "@fontsource-variable/inter";
 import "@fontsource-variable/space-grotesk";
 import "./globals.css";
 import { SITE_URL } from "@/lib/data";
+import { RevealOnScroll, SmoothScroll } from "@/components/scroll-effects";
 
 const DESCRIPTION =
   "Mohit Walia designs and builds web apps, AI solutions and automation systems that help businesses grow faster and work smarter. Top Rated Plus on Upwork.";
@@ -38,7 +39,11 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        <SmoothScroll />
+        <RevealOnScroll />
+        {children}
+      </body>
     </html>
   );
 }

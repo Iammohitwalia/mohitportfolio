@@ -1,10 +1,9 @@
 import Image from "next/image";
 import {
-  FEATURED_REVIEW,
+  ALL_REVIEWS,
   INTRO,
   PILLARS,
   PROJECTS,
-  REVIEWS,
   SERVICES,
   STATS,
   STEPS,
@@ -14,13 +13,17 @@ import {
 import { Btn, Eyebrow, H2, Section, Tags } from "@/components/ui";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { Typing } from "@/components/typing";
+import { Marquee } from "@/components/marquee";
+import { Slider } from "@/components/slider";
 
 function Hero() {
   return (
+    <>
+    <SiteHeader variant="spotlight" />
     <div id="top" className="bg-ink text-paper">
-      <SiteHeader variant="spotlight" />
       <main className="flex flex-wrap items-end gap-x-10 gap-y-8 px-5 pt-8 md:px-[5%] md:pt-[clamp(32px,5vw,72px)]">
-        <section className="flex min-w-0 flex-[1_1_480px] flex-col items-start gap-6 pb-2 md:gap-7 md:pb-[clamp(32px,5vw,72px)]">
+        <section className="hero-in flex min-w-0 flex-[1_1_480px] flex-col items-start gap-6 pb-2 md:gap-7 md:pb-[clamp(32px,5vw,72px)]">
           <span className="inline-flex items-center gap-2.5 rounded-full border border-[#3a3f3a] px-4 py-2 text-[13.5px] md:text-[14px]">
             <span className="size-2 rounded-full bg-lime" aria-hidden="true" />
             Available for new projects
@@ -28,7 +31,7 @@ function Hero() {
           <h1 className="m-0 font-display text-[46px] font-bold leading-none tracking-[-0.035em] md:text-[clamp(46px,6.6vw,96px)]">
             Build. Automate.
             <br />
-            <span className="text-lime">Scale your ideas</span>
+            <span className="text-lime">Scale your <Typing words={["ideas", "startup", "product", "business"]} /></span>
             <br />
             into reality.
           </h1>
@@ -63,15 +66,18 @@ function Hero() {
         ))}
       </dl>
     </div>
+    </>
   );
 }
 
 function Strip() {
   return (
-    <div aria-hidden="true" className="flex flex-wrap justify-center gap-x-8 gap-y-1.5 bg-lime px-5 py-[18px] font-display text-[15px] font-semibold text-ink md:px-[5%] md:py-5 md:text-[17px]">
-      {TECH.map((t) => (
-        <span key={t} className="whitespace-nowrap">{t}</span>
-      ))}
+    <div aria-hidden="true" className="bg-lime py-[18px] font-display text-[15px] font-semibold text-ink md:py-5 md:text-[17px]">
+      <Marquee seconds={40}>
+        {TECH.map((t) => (
+          <span key={t} className="whitespace-nowrap">{t}</span>
+        ))}
+      </Marquee>
     </div>
   );
 }
@@ -189,21 +195,15 @@ function Testimonials() {
         <Eyebrow className="text-lime">Client feedback</Eyebrow>
         <H2 className="text-[34px] md:text-[clamp(34px,4.6vw,60px)]">What clients say</H2>
       </div>
-      <div className="flex flex-wrap gap-4 md:gap-5">
-        <figure className="m-0 flex flex-[2_1_420px] flex-col justify-between gap-6 rounded-[24px] bg-lime p-6 text-ink md:rounded-[28px] md:p-[clamp(26px,3.5vw,48px)]">
-          <figcaption className="text-[14px] font-semibold">★★★★★ {FEATURED_REVIEW.rating} · {FEATURED_REVIEW.job}</figcaption>
-          <blockquote className="m-0 font-display text-[21px] leading-[1.3] md:text-[clamp(21px,2.3vw,30px)]">“{FEATURED_REVIEW.quote}”</blockquote>
-        </figure>
-        <div className="flex flex-[1_1_280px] flex-col gap-4 md:gap-5">
-          {REVIEWS.slice(0, 2).map((r) => (
-            <figure key={r.quote} className="m-0 flex flex-1 flex-col justify-between gap-3.5 rounded-[24px] border border-line p-6">
-              <figcaption className="text-[13.5px] text-lime">★★★★★ {r.rating}</figcaption>
-              <blockquote className="m-0 font-display text-[20px] leading-[1.3]">“{r.quote}”</blockquote>
-              <span className="text-[13px] text-mute">{r.job}</span>
-            </figure>
-          ))}
-        </div>
-      </div>
+      <Slider label="Client reviews" tone="dark">
+        {ALL_REVIEWS.map((r, i) => (
+          <figure key={r.quote} className={i === 0 ? "m-0 flex w-full flex-col justify-between gap-6 rounded-[24px] bg-lime p-6 text-ink md:rounded-[28px] md:p-8" : "m-0 flex w-full flex-col justify-between gap-6 rounded-[24px] border border-line p-6 md:rounded-[28px] md:p-8"}>
+            <figcaption className={i === 0 ? "text-[14px] font-semibold" : "text-[14px] text-lime"}>★★★★★ {r.rating}</figcaption>
+            <blockquote className={`m-0 font-display leading-[1.3] ${r.quote.length > 120 ? "text-[19px] md:text-[21px]" : "text-[22px] md:text-[26px]"}`}>“{r.quote}”</blockquote>
+            <span className={i === 0 ? "text-[13px] opacity-70" : "text-[13px] text-mute"}>{r.job}</span>
+          </figure>
+        ))}
+      </Slider>
     </Section>
   );
 }

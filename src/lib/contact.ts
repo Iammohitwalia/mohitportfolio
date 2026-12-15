@@ -1,6 +1,6 @@
 import { UPWORK } from "@/lib/data";
 
-/** WhatsApp is only used as the destination for the contact form. The number is never rendered on the page. */
+/** WhatsApp is only used as the destination for the contact form. */
 const WHATSAPP = "https://wa.me/917018629215";
 
 export function whatsappUrl(message: string) {

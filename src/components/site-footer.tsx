@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { INTRO, NAV, UPWORK, VERSIONS, type VersionId } from "@/lib/data";
+import { CONTACT, INTRO, NAV, UPWORK, VERSIONS, type VersionId } from "@/lib/data";
 import { Btn, Logo, cx } from "@/components/ui";
 
 export function SiteFooter({
@@ -30,6 +30,11 @@ export function SiteFooter({
               </Link>
             ))}
           </nav>
+          <div className="flex flex-col">
+            <span className="mb-2 text-[13px] text-mute">Contact</span>
+            <a href={CONTACT.phoneHref} className="flex min-h-[44px] items-center text-[16px] no-underline hover:opacity-75 md:min-h-0 md:py-1.5 md:text-[15px]">{CONTACT.phone}</a>
+            <a href={CONTACT.emailHref} className="flex min-h-[44px] items-center break-all text-[16px] no-underline hover:opacity-75 md:min-h-0 md:py-1.5 md:text-[15px]">{CONTACT.email}</a>
+          </div>
           <div className="flex w-full flex-[1_1_260px] flex-col items-start gap-3.5 md:max-w-[340px]">
             <span className="font-display text-[24px] font-bold leading-[1.15] md:text-[22px]">
               Tell me what you want to build.
