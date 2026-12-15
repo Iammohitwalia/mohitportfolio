@@ -16,7 +16,7 @@ import { Typing } from "@/components/typing";
 import { Marquee } from "@/components/marquee";
 import { Slider } from "@/components/slider";
 
-const BAND = ["Web apps", "AI solutions", "Automation", "Online stores", "API integration"];
+const BAND = ["Claude", "ChatGPT", "AI assistants", "Automation", "Web apps", "API integration"];
 
 function Hero() {
   return (
@@ -25,10 +25,10 @@ function Hero() {
     <div id="top" className="bg-ink text-paper">
       <main className="hero-in px-5 pb-0 pt-6 text-center md:px-[5%] md:pt-10">
         <p className="m-0 font-display text-[20px] md:text-[26px]">
-          Hi, I&rsquo;m Mohit. <Typing words={["Full stack developer.", "Next.js engineer.", "AI automation builder."]} />
+          Hi, I&rsquo;m Mohit. <Typing words={["Claude & ChatGPT builder.", "AI automation expert.", "Full stack developer."]} />
         </p>
         <h1 className="m-0 mt-2 font-display text-[clamp(44px,11.5vw,156px)] font-bold uppercase leading-[0.92] tracking-[-0.04em] text-lime md:text-[clamp(48px,10.5vw,156px)]">
-          Build &amp; scale
+          Build with AI
         </h1>
         <div className="mx-auto mt-8 grid max-w-[1200px] grid-cols-1 items-end gap-8 md:mt-6 md:grid-cols-[1fr_1.1fr_1fr] md:gap-6">
           <div className="order-2 flex flex-col items-center gap-5 pb-4 text-center md:order-1 md:items-start md:pb-10 md:text-left">
@@ -75,7 +75,7 @@ function About() {
   return (
     <Section id="about" className="bg-ink">
       <p className="m-0 mb-12 max-w-[1100px] font-display text-[clamp(30px,5vw,68px)] font-bold leading-[1.08] tracking-[-0.03em] md:mb-16">
-        I build software that <span className="text-lime">stays clear as it grows</span> — the interface people use and the systems behind it.
+        I put <span className="text-lime">Claude and ChatGPT to work</span> inside your product and your daily operations.
       </p>
       <ul className="m-0 grid list-none grid-cols-1 gap-6 p-0 md:grid-cols-3 md:gap-8">
         {PILLARS.map((p, i) => (

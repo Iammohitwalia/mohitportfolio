@@ -4,7 +4,7 @@ export const CHAT =
   encodeURIComponent("Hi Mohit, I found your website and would like to discuss a project.");
 
 export const INTRO =
-  "I design and build web apps, AI solutions and automation systems that help businesses grow faster and work smarter.";
+  "I build AI products and automation with Claude and ChatGPT, backed by full stack engineering in Next.js, so your business works faster with less manual effort.";
 
 export const CONTACT = {
   phone: "+91 70186 29215",
@@ -68,16 +68,16 @@ export const PROJECTS: Project[] = [
 
 export const SERVICES = [
   {
+    name: "Claude & ChatGPT Solutions",
+    description:
+      "Assistants, document tools and workflow automation built on Claude and ChatGPT, with a review step you control.",
+    tags: ["Claude", "ChatGPT", "Automation"],
+  },
+  {
     name: "Web Development",
     description:
       "Modern, scalable and high-performance web applications using Next.js, React and more.",
     tags: ["Next.js", "React", "TypeScript"],
-  },
-  {
-    name: "AI & Automation",
-    description:
-      "Integrate AI, LLMs and automation workflows to streamline your business processes.",
-    tags: ["OpenAI", "Claude", "Automation"],
   },
   {
     name: "Technical Consulting",
@@ -118,18 +118,20 @@ export const SERVICES = [
 ];
 
 export const TECH = [
+  "Claude",
+  "ChatGPT",
+  "OpenAI API",
+  "Anthropic API",
+  "Claude Code",
+  "Automation",
   "Next.js",
   "React",
   "TypeScript",
   "Node.js",
-  "Tailwind CSS",
   "Vercel",
   "Stripe",
   "PostgreSQL",
-  "MongoDB",
-  "Prisma",
   "Supabase",
-  "Firebase",
 ];
 
 export const STEPS = [
@@ -178,16 +180,16 @@ export const REVIEWS = [
 
 export const PILLARS = [
   {
-    title: "Web applications",
-    text: "Interfaces and product flows in Next.js and React.",
-  },
-  {
-    title: "AI-powered solutions",
-    text: "Assistants, LLMs, and workflows inside the product.",
+    title: "Claude and ChatGPT solutions",
+    text: "Assistants, document tools, and AI features built on Claude and ChatGPT.",
   },
   {
     title: "Automation systems",
-    text: "The repetitive work, taken out of the business.",
+    text: "Support, sales, and back-office tasks taken off your team's plate.",
+  },
+  {
+    title: "Web applications",
+    text: "The Next.js and React product around the AI, built to last.",
   },
 ];
 

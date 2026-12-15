@@ -39,11 +39,10 @@ function Hero() {
               Full stack developer · Himachal Pradesh, India
             </span>
             <h1 className="m-0 font-display text-[44px] leading-[1.02] tracking-[-0.035em] md:text-[clamp(44px,6.4vw,92px)] md:leading-none">
-              I turn ideas into{" "}
+              I build AI products{" "}
               <span className="rounded-[10px] bg-lime px-2 md:rounded-[14px] md:px-3">
-                <Typing words={["working", "scalable", "reliable", "automated"]} />
-              </span>{" "}
-              products.
+                <Typing words={["with Claude", "with ChatGPT", "that work", "that scale"]} />
+              </span>
             </h1>
             <div className="flex flex-wrap items-end justify-between gap-5">
               <p className="m-0 max-w-[420px] text-[16.5px] leading-[1.6] text-body md:text-[17px]">
@@ -90,11 +89,11 @@ function Hero() {
             ★ Top Rated Plus
           </div>
           <div className="absolute inset-x-3.5 bottom-3.5 flex flex-wrap justify-between gap-2 rounded-2xl bg-white px-3.5 py-3 text-[12.5px] font-semibold md:inset-x-[22px] md:bottom-[22px] md:rounded-[20px] md:px-5 md:py-4 md:text-[14px]">
+            <span>Claude</span>
+            <span>ChatGPT</span>
+            <span>Automation</span>
             <span>Next.js</span>
             <span>React</span>
-            <span>Node.js</span>
-            <span>AI</span>
-            <span>Automation</span>
           </div>
         </section>
       </main>
@@ -137,10 +136,10 @@ function About() {
       <div className="flex w-full flex-[1_1_440px] flex-col gap-[22px]">
         <div>
           <Eyebrow className="text-green">About me</Eyebrow>
-          <H2 className="text-[34px] md:text-[clamp(34px,4.6vw,60px)]">I build software that stays clear as it grows.</H2>
+          <H2 className="text-[34px] md:text-[clamp(34px,4.6vw,60px)]">I put Claude and ChatGPT to work inside real products.</H2>
         </div>
         <p className="m-0 text-[16.5px] leading-[1.65] text-body md:text-[18px]">
-          I partner with founders and teams to design, build, and automate the software their business runs on. The work covers the interface people use and the systems behind it.
+          AI is now part of how every industry works. I help founders and teams use Claude and ChatGPT where they save real time: support, documents, sales and internal tools. Then I build the Next.js product and integrations around them so it keeps working.
         </p>
         <ul className="m-0 flex list-none flex-col gap-2.5 p-0 md:gap-[22px]">
           {PILLARS.map((p) => (

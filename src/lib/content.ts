@@ -12,7 +12,7 @@ export const getPost = (slug: string) => POSTS.find((p) => p.slug === slug);
 
 export const FAQ_GROUPS: Record<string, { q: string; a: string }[]> = {
   "Getting started": [
-    { q: "What kinds of projects do you take on?", a: "Websites, online stores, web apps, and automation. That includes new builds, rebuilds, and the backend, payments, and deployment behind them." },
+    { q: "What kinds of projects do you take on?", a: "AI assistants and automation on Claude and ChatGPT, plus websites, online stores, and web apps. That includes new builds, rebuilds, and the backend, payments, and deployment behind them." },
     { q: "How do we get started?", a: "Send a message on WhatsApp with what you want to build. I reply there, and we can book a short intro call if the project is a fit." },
     { q: "What happens on the first call?", a: "It is about 30 minutes. We cover the product, the timeline, and what the first version needs to do. You leave with a clear next step." },
     { q: "How soon do you reply?", a: "I reply on WhatsApp or email, usually within 24 hours. If the project is a fit, the next step is a short call." },
@@ -24,7 +24,9 @@ export const FAQ_GROUPS: Record<string, { q: string; a: string }[]> = {
     { q: "Can you sign an NDA?", a: "Yes. Send it before we talk through anything confidential, and I will review and sign it." },
   ],
   "Technology and builds": [
-    { q: "What technologies do you work with?", a: "Next.js, React, TypeScript, and Node.js for product work. WordPress, Shopify, and Webflow when those are the right tool. I also build APIs, automation, and AI features on top of that stack." },
+    { q: "Do you work with Claude and ChatGPT?", a: "Yes, they are my main focus. I build assistants, document tools, and automation on Claude and ChatGPT, and I choose between them per task. Next.js and Node.js carry the product around them." },
+    { q: "What technologies do you work with?", a: "Claude, ChatGPT, and the Anthropic and OpenAI APIs first, then Next.js, React, TypeScript, and Node.js for the product. WordPress, Shopify, and Webflow when those are the right tool." },
+    { q: "Is my data safe with AI tools?", a: "I send a model only the data a feature needs, and we check the provider's data terms before launch. Sensitive fields can be removed or masked first, and every feature gets logs and a human review step where it matters." },
     { q: "Do you rebuild existing sites?", a: "Yes. We keep what is working, replace what is slowing you down, and move content across with a plan instead of a surprise." },
     { q: "Can my team edit the content?", a: "Yes. The editing path is part of the build, whether that is a CMS, a simple admin, or files your team already understands." },
   ],

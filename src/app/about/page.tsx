@@ -44,14 +44,14 @@ export default function Page() {
               <span className="relative mx-[.12em] inline-block h-[clamp(52px,6.4vw,96px)] w-[clamp(100px,13vw,200px)] -translate-y-[.06em] overflow-hidden rounded-full bg-lime align-middle">
                 <Image src="/me.webp" alt="Mohit Walia" fill sizes="200px" priority className="object-cover object-[50%_10%]" />
               </span>{" "}
-              into digital{" "}
+              into AI-powered{" "}
               <span className="mx-[.12em] inline-flex h-[clamp(52px,6.4vw,96px)] w-[clamp(84px,10vw,150px)] -translate-y-[.06em] items-center justify-center rounded-full bg-ink align-middle text-[.5em] text-lime" aria-hidden="true">
                 &lt;/&gt;
               </span>{" "}
               solutions.
             </h1>
             <p className="mx-auto mb-0 mt-7 max-w-[660px] text-[17px] leading-[1.6] text-body md:text-[19px]">
-              I&rsquo;m Mohit Walia, a full-stack developer and technical consultant building modern web applications, AI-powered platforms, and automation systems for startups and businesses worldwide.
+              I&rsquo;m Mohit Walia, an AI developer and full-stack engineer. I build with Claude and ChatGPT, and I pair them with modern web applications and automation systems for startups and businesses worldwide.
             </p>
             <div className="mx-auto mt-7 flex max-w-[420px] flex-col justify-center gap-3 sm:max-w-none sm:flex-row">
               <Btn href={CHAT} tone="ink">Let&rsquo;s work together</Btn>
@@ -81,9 +81,9 @@ export default function Page() {
           <div className="font-display text-[26px] font-bold text-lime md:text-[28px]">Mohit Walia</div>
         </div>
         <div className="flex flex-[1.3_1_460px] flex-col gap-5 rounded-[28px] bg-paper p-6 text-[16.5px] leading-[1.7] text-body md:gap-[22px] md:rounded-[32px] md:p-14 md:text-[18px]">
-          <p className="m-0">My journey into technology started with a simple curiosity about how websites and apps work. What began as a hobby gradually turned into a career, and today I get to work on existing products, solve real-world problems, and build software that people rely on.</p>
+          <p className="m-0">My journey into technology started with a simple curiosity about how websites and apps work. What began as a hobby gradually turned into a career, and today much of my work is putting Claude and ChatGPT to use inside real products and workflows, from support assistants to document tools and automation.</p>
           <p className="m-0">Over the years I&rsquo;ve had the opportunity to work with start-ups, agencies, and established businesses across the US, UK, Australia, and India, helping them design, develop, and scale their digital products.</p>
-          <p className="m-0">I continuously learn, explore new technologies, and focus on delivering clean, maintainable, and high-quality solutions that help businesses grow.</p>
+          <p className="m-0">AI is moving fast and is now leading change in almost every industry, so I keep learning the latest Claude and ChatGPT capabilities and use them only where they give a measurable result. The goal is clean, maintainable solutions that help businesses grow.</p>
         </div>
         <div className="relative min-h-[260px] flex-[1_1_100%] overflow-hidden rounded-[28px] md:min-h-[460px] md:rounded-[32px]">
           <Image src="/img/about.webp" alt="Mohit Walia working on a laptop" fill sizes="(min-width: 1280px) 1200px, 100vw" className="object-cover object-[50%_30%]" />

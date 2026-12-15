@@ -25,7 +25,7 @@ The site is built around an **Ink and Lime** brand: near-black and paper surface
 | `/about` | About, story, journey, values, tech stack |
 | `/services` | Filterable and searchable list of 10 services |
 | `/services/[slug]` | One page per service (overview, problem, solution, process, deliverables, FAQ) |
-| `/blog`, `/blog/[slug]` | 12 posts with category filter, table of contents and related posts |
+| `/blog`, `/blog/[slug]` | 29 posts with category filter, table of contents and related posts |
 | `/faq` | Grouped questions and answers |
 | `/contact` | Contact details and a project enquiry form |
 | `/privacy`, `/terms` | Legal pages |
@@ -60,7 +60,7 @@ Switch between the three homepage designs with the **Design** links next to the 
 - Three homepage designs sharing one data layer
 - Fully responsive: desktop, tablet and mobile, with a mobile menu
 - Motion: sticky header that blurs on scroll, Lenis smooth scrolling, scroll-reveal on every section, running tech marquees, typing headlines on the homepages, and a swipeable testimonial slider. All of it switches off when the visitor prefers reduced motion
-- Static generation for every page, including 10 service pages and 12 blog posts
+- Static generation for every page, including 10 service pages and 29 blog posts
 - Services list with category filter and search; blog with category filter
 - Contact form that opens WhatsApp with the enquiry filled in. Nothing is stored on the site. Phone and email are listed on the Contact page and in the footer
 - SEO: metadata, Open Graph and Twitter cards, `sitemap.xml`, `robots.txt`

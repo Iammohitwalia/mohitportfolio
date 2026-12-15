@@ -29,11 +29,11 @@ function Hero() {
             Available for new projects
           </span>
           <h1 className="m-0 font-display text-[46px] font-bold leading-none tracking-[-0.035em] md:text-[clamp(46px,6.6vw,96px)]">
-            Build. Automate.
+            Claude &amp; ChatGPT.
             <br />
             <span className="text-lime">Scale your <Typing words={["ideas", "startup", "product", "business"]} /></span>
             <br />
-            into reality.
+            with AI.
           </h1>
           <p className="m-0 max-w-[500px] text-[16.5px] leading-[1.6] text-mute md:text-[18px]">{INTRO}</p>
           <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
@@ -87,11 +87,11 @@ function About() {
     <Section id="about" className="bg-ink" innerClassName="flex flex-wrap gap-10 md:gap-[clamp(32px,6vw,96px)]">
       <div className="flex-[1_1_380px]">
         <Eyebrow className="text-lime">About me</Eyebrow>
-        <H2 className="text-[34px] md:text-[clamp(34px,4.6vw,60px)]">I build software that stays clear as it grows.</H2>
+        <H2 className="text-[34px] md:text-[clamp(34px,4.6vw,60px)]">I put Claude and ChatGPT to work inside real products.</H2>
       </div>
       <div className="flex flex-[1_1_420px] flex-col gap-6">
         <p className="m-0 text-[16.5px] leading-[1.65] text-mute md:text-[18px]">
-          I partner with founders and teams to design, build, and automate the software their business runs on. The work covers the interface people use and the systems behind it.
+          AI is now part of how every industry works. I help founders and teams use Claude and ChatGPT where they save real time: support, documents, sales and internal tools. Then I build the Next.js product and integrations around them so it keeps working.
         </p>
         <ul className="m-0 list-none p-0">
           {PILLARS.map((p) => (
