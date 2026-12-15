@@ -15,6 +15,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { Typing } from "@/components/typing";
 import { Marquee } from "@/components/marquee";
 import { Slider } from "@/components/slider";
+import { AiSection } from "@/components/ai-section";
 
 const BENTO_CARDS = [
   { span: "sm:col-span-2", bg: "bg-card2", fg: "text-paper", ac: "text-lime" },
@@ -330,6 +331,7 @@ export function BentoHome() {
       <Hero />
       <TechStrip />
       <About />
+      <AiSection variant="bento" />
       <Services />
       <Projects />
       <Process />

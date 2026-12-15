@@ -16,6 +16,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { Typing } from "@/components/typing";
 import { Marquee } from "@/components/marquee";
 import { Slider } from "@/components/slider";
+import { AiSection } from "@/components/ai-section";
 
 function Hero() {
   return (
@@ -233,6 +234,7 @@ export function SpotlightHome() {
       <Hero />
       <Strip />
       <About />
+      <AiSection variant="spotlight" />
       <Services />
       <Projects />
       <Process />

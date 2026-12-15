@@ -15,6 +15,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { Typing } from "@/components/typing";
 import { Marquee } from "@/components/marquee";
 import { Slider } from "@/components/slider";
+import { AiSection } from "@/components/ai-section";
 
 const BAND = ["Claude", "ChatGPT", "AI assistants", "Automation", "Web apps", "API integration"];
 
@@ -227,6 +228,7 @@ export function BigTypeHome() {
     <>
       <Hero />
       <About />
+      <AiSection variant="bigtype" />
       <Services />
       <Projects />
       <Stats />
