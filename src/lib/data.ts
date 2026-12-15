@@ -1,0 +1,187 @@
+export const UPWORK = "https://www.upwork.com/freelancers/~013acada4d2ae1f464";
+
+export const INTRO =
+  "I design and build web apps, AI solutions and automation systems that help businesses grow faster and work smarter.";
+
+export const NAV = [
+  { label: "About", href: "#about" },
+  { label: "Projects", href: "#projects" },
+  { label: "Services", href: "#services" },
+  { label: "Testimonials", href: "#testimonials" },
+  { label: "Contact", href: "#contact" },
+];
+
+export const STATS = [
+  { value: "Top Rated Plus", label: "on Upwork" },
+  { value: "250+", label: "projects delivered" },
+  { value: "100%", label: "job success" },
+  { value: "5+ years", label: "experience" },
+];
+
+export type Project = {
+  name: string;
+  category: string;
+  description: string;
+  href: string;
+  image: string;
+};
+
+export const PROJECTS: Project[] = [
+  {
+    name: "Zentro",
+    category: "E-Commerce",
+    description:
+      "Fashion store with collections, a cart, and product pages for athletic wear and streetwear.",
+    href: "https://zentro-livid.vercel.app/",
+    image: "/work/zentro.jpg",
+  },
+  {
+    name: "Everleaf",
+    category: "E-Commerce",
+    description:
+      "Dispensary storefront with an age gate, shop categories, daily deals, and featured products.",
+    href: "https://everleaf-store.vercel.app/",
+    image: "/work/everleaf.jpg",
+  },
+  {
+    name: "Movieflix",
+    category: "Streaming",
+    description:
+      "Movie app with a featured title, trending rows, and lists for now playing, top rated, and upcoming films.",
+    href: "https://v0-movieflixx.vercel.app/",
+    image: "/work/movieflix.jpg",
+  },
+];
+
+export const SERVICES = [
+  {
+    name: "Web Development",
+    description:
+      "Modern, scalable and high-performance web applications using Next.js, React and more.",
+    tags: ["Next.js", "React", "TypeScript"],
+  },
+  {
+    name: "AI & Automation",
+    description:
+      "Integrate AI, LLMs and automation workflows to streamline your business processes.",
+    tags: ["OpenAI", "Claude", "Automation"],
+  },
+  {
+    name: "Technical Consulting",
+    description:
+      "Get expert guidance on architecture, tech stack and scaling your product.",
+    tags: ["Strategy", "Architecture", "Scaling"],
+  },
+  {
+    name: "CMS & No-Code",
+    description:
+      "Webflow, WordPress, Shopify and custom CMS solutions for fast and flexible websites.",
+    tags: ["Webflow", "WordPress", "Shopify"],
+  },
+  {
+    name: "API Integration",
+    description:
+      "Third-party API integrations, payment systems, CRMs and custom solutions.",
+    tags: ["Stripe", "Twilio", "Airtable"],
+  },
+  {
+    name: "Cloud & DevOps",
+    description:
+      "Deployment, server setup, CI/CD and cloud infrastructure on Vercel, AWS and more.",
+    tags: ["Vercel", "AWS", "DevOps"],
+  },
+  {
+    name: "Database & Backend",
+    description:
+      "Node.js, Express.js, MongoDB, PostgreSQL and scalable backend systems.",
+    tags: ["Node.js", "PostgreSQL", "MongoDB"],
+  },
+  {
+    name: "Maintenance & Support",
+    description:
+      "Ongoing support, feature updates and performance optimization to keep your product running smoothly.",
+    tags: ["Monitoring", "Updates", "Support"],
+  },
+];
+
+export const TECH = [
+  "Next.js",
+  "React",
+  "TypeScript",
+  "Node.js",
+  "Tailwind CSS",
+  "Vercel",
+  "Stripe",
+  "PostgreSQL",
+  "MongoDB",
+  "Prisma",
+  "Supabase",
+  "Firebase",
+];
+
+export const STEPS = [
+  {
+    name: "Discovery",
+    text: "We pin down the outcome, the constraints, and what the first release has to do.",
+  },
+  {
+    name: "Planning",
+    text: "I turn that into a scope, a sequence, and the technical approach.",
+  },
+  {
+    name: "Development",
+    text: "I build in small slices you can review, on a stack that stays understandable.",
+  },
+  {
+    name: "Launch",
+    text: "I ship it, watch the first days, and leave you with a clear way to change it.",
+  },
+];
+
+export const FEATURED_REVIEW = {
+  quote:
+    "I had the pleasure of working with Mohit on the development of my website, and the experience was great from start to finish. He was always responsive, attentive to every request, and quick to address any feedback or changes needed.",
+  rating: "4.9",
+  job: "Convert Figma Design to WooCommerce",
+};
+
+export const REVIEWS = [
+  {
+    quote: "Knowledgeable, on time, and pleasant to work with.",
+    job: "Next.js, Node.js Developer",
+    rating: "5.0",
+  },
+  {
+    quote: "A must hire for your project!",
+    job: "WordPress Website Development with ACH Payments",
+    rating: "5.0",
+  },
+  {
+    quote: "Strongly recommend.",
+    job: "WordPress and Figma designer",
+    rating: "5.0",
+  },
+];
+
+export const PILLARS = [
+  {
+    title: "Web applications",
+    text: "Interfaces and product flows in Next.js and React.",
+  },
+  {
+    title: "AI-powered solutions",
+    text: "Assistants, LLMs, and workflows inside the product.",
+  },
+  {
+    title: "Automation systems",
+    text: "The repetitive work, taken out of the business.",
+  },
+];
+
+export const VERSIONS = [
+  { id: "bento", label: "Bento", href: "/" },
+  { id: "spotlight", label: "Spotlight", href: "/v1" },
+  { id: "bigtype", label: "Big type", href: "/v3" },
+] as const;
+
+export type VersionId = (typeof VERSIONS)[number]["id"];
