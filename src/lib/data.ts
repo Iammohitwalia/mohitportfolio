@@ -3,12 +3,15 @@ export const UPWORK = "https://www.upwork.com/freelancers/~013acada4d2ae1f464";
 export const INTRO =
   "I design and build web apps, AI solutions and automation systems that help businesses grow faster and work smarter.";
 
+export const SITE_URL = "https://ckip.vercel.app";
+
 export const NAV = [
-  { label: "About", href: "#about" },
-  { label: "Projects", href: "#projects" },
-  { label: "Services", href: "#services" },
-  { label: "Testimonials", href: "#testimonials" },
-  { label: "Contact", href: "#contact" },
+  { label: "About", href: "/about" },
+  { label: "Services", href: "/services" },
+  { label: "Projects", href: "/#projects" },
+  { label: "Blog", href: "/blog" },
+  { label: "FAQ", href: "/faq" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export const STATS = [

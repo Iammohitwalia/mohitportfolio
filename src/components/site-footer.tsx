@@ -25,9 +25,9 @@ export function SiteFooter({
           <nav aria-label="Footer" className="grid grid-cols-2 gap-x-3 md:flex md:flex-col md:gap-0">
             <span className="col-span-2 mb-2 text-[13px] text-mute">Explore</span>
             {NAV.map((n) => (
-              <a key={n.href} href={n.href} className="flex min-h-[44px] items-center text-[16px] no-underline hover:opacity-75 md:min-h-0 md:py-1.5 md:text-[15px]">
+              <Link key={n.href} href={n.href} className="flex min-h-[44px] items-center text-[16px] no-underline hover:opacity-75 md:min-h-0 md:py-1.5 md:text-[15px]">
                 {n.label}
-              </a>
+              </Link>
             ))}
           </nav>
           <div className="flex w-full flex-[1_1_260px] flex-col items-start gap-3.5 md:max-w-[340px]">
@@ -57,7 +57,11 @@ export function SiteFooter({
               )}
             </nav>
           </div>
-          <span>Privacy Policy · Terms &amp; Conditions</span>
+          <span className="flex flex-wrap gap-x-3">
+            <Link href="/privacy" className="text-mute underline-offset-4 hover:underline">Privacy Policy</Link>
+            <span aria-hidden="true">·</span>
+            <Link href="/terms" className="text-mute underline-offset-4 hover:underline">Terms &amp; Conditions</Link>
+          </span>
         </div>
       </div>
     </footer>

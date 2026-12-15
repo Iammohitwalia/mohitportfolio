@@ -1,0 +1,82 @@
+{
+ "privacy": {
+  "title": "Privacy Policy",
+  "lead": "How this portfolio website handles information when you visit or get in touch.",
+  "sections": [
+   {
+    "h": "Who this covers",
+    "p": [
+     "This policy describes the portfolio website of Mohit Walia, based in Himachal Pradesh, India. It applies to this site only. It does not cover WhatsApp, Upwork, Vercel, or the live product demos linked from the projects page. Those services have their own policies."
+    ]
+   },
+   {
+    "h": "What this site collects",
+    "p": [
+     "The site does not ask you to create an account, and it does not run advertising or analytics cookies. You can read every page without submitting personal information.",
+     "The contact form does not save your message on this website. Submit opens WhatsApp with the details you typed. The message is sent only if you send it yourself in WhatsApp. From that point, WhatsApp processes it under its own terms."
+    ]
+   },
+   {
+    "h": "Hosting",
+    "p": [
+     "The site is hosted on Vercel. Delivering a page can involve ordinary connection data such as your IP address, browser, and the page you requested. That data is used to run the site. It is not sold, and it is not used to build an advertising profile."
+    ]
+   },
+   {
+    "h": "How to reach me",
+    "p": [
+     "Questions about this policy can be sent to me on Upwork. Related terms are on the Terms & Conditions page."
+    ]
+   }
+  ]
+ },
+ "terms": {
+  "title": "Terms & Conditions",
+  "lead": "Terms for using this portfolio website and for starting a project enquiry.",
+  "sections": [
+   {
+    "h": "Using this website",
+    "p": [
+     "This site presents Mohit Walia's work and a way to get in touch. By using it, you agree to these terms. If you do not agree, please leave the site."
+    ]
+   },
+   {
+    "h": "Work shown here",
+    "p": [
+     "Zentro, Everleaf, and Movieflix are products I built and linked as live examples. Screenshots and descriptions are there to show the product. They are not a promise that the same scope, timeline, or result will fit a different project."
+    ]
+   },
+   {
+    "h": "Reviews",
+    "p": [
+     "Testimonials are reviews left on Upwork for completed contracts. They are shown with the contract title, rating, and dates from those reviews. They describe past work, not a guarantee of a future engagement."
+    ]
+   },
+   {
+    "h": "Enquiries are not a contract",
+    "p": [
+     "A form submission, WhatsApp message, or call is a conversation. Paid work starts only after we agree the scope, price, and timeline in writing. Until then, nothing on this site is an offer you can accept by using the form."
+    ]
+   },
+   {
+    "h": "The site itself",
+    "p": [
+     "The writing, layout, and original graphics on this portfolio belong to Mohit Walia. You may share a link to a page. You may not copy the site and present it as your own.",
+     "The site is provided as it is. Pages can change, and a demo link can go offline. I am not liable for decisions you make solely from reading the portfolio, to the extent Indian law allows that limit."
+    ]
+   },
+   {
+    "h": "External services",
+    "p": [
+     "Links to project demos, Upwork, and WhatsApp leave this site. Those services set their own terms. The Privacy Policy explains what this website itself does with information."
+    ]
+   },
+   {
+    "h": "Law and contact",
+    "p": [
+     "These terms are governed by the laws of India. Questions can be sent to me on Upwork."
+    ]
+   }
+  ]
+ }
+}

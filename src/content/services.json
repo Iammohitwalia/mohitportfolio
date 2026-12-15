@@ -1,0 +1,1045 @@
+[
+ {
+  "slug": "web-development",
+  "title": "Web Development",
+  "description": "Custom websites and web apps built around how the business actually works, not a theme with your logo dropped in.",
+  "category": "Product engineering",
+  "h1": "Web development for products people keep using.",
+  "intro": "I design and build the interface, the backend, and the release path as one system. The result is a site or app you can change without starting over.",
+  "timeline": "4–10 weeks",
+  "technology": "Next.js",
+  "updated": "24 Sep 2026",
+  "reading": "6 min",
+  "overview": "This is for a new site, a rebuild, or a product that has outgrown a page builder. I work from the flows your customers and team use, then implement them in a stack that stays understandable.",
+  "problem": "A lot of web projects start from a template. The first version looks finished, then every real requirement — accounts, content, payments, search — turns into a plugin pile that is slow and hard to change.",
+  "solution": "I scope a first release that covers the real journeys, build it in Next.js and TypeScript, and keep the content model and the interface in the same codebase so later features have a place to land.",
+  "features": [
+   {
+    "title": "A clear information model",
+    "text": "Pages, collections, and accounts match the business, so editors are not fighting the CMS."
+   },
+   {
+    "title": "Fast public pages",
+    "text": "The important routes are server-rendered and cached where it helps, so the first view is quick."
+   },
+   {
+    "title": "Room to grow",
+    "text": "Auth, payments, and integrations are added as parts of the product, not as afterthoughts."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Discovery",
+    "text": "We pin down the outcome, the constraints, and what the first release has to do."
+   },
+   {
+    "title": "Planning",
+    "text": "I turn that into a scope, a sequence, and the technical approach."
+   },
+   {
+    "title": "Development",
+    "text": "I build in small slices you can review, on the stack this service uses."
+   },
+   {
+    "title": "Testing",
+    "text": "We check the flows that matter before anything is treated as finished."
+   },
+   {
+    "title": "Launch",
+    "text": "I ship it, watch the first days, and leave you with a clear way to change it."
+   }
+  ],
+  "stack": [
+   "Next.js",
+   "React",
+   "TypeScript",
+   "Tailwind",
+   "Node.js",
+   "Vercel"
+  ],
+  "benefits": [
+   {
+    "title": "One codebase",
+    "text": "Design, content, and logic live together, so a change does not mean three tools."
+   },
+   {
+    "title": "Honest scope",
+    "text": "The first release is the part people will actually use, not a catalogue of screens."
+   },
+   {
+    "title": "You can ship again",
+    "text": "The handoff includes how to edit, deploy, and add the next feature."
+   }
+  ],
+  "deliverables": [
+   "Working web application",
+   "Content structure and admin path",
+   "Deployment on Vercel or your host",
+   "Short notes on how to update it"
+  ],
+  "plan": [
+   {
+    "when": "Week 1",
+    "title": "Shape",
+    "text": "Flows, content, and the technical outline."
+   },
+   {
+    "when": "Weeks 2–7",
+    "title": "Build",
+    "text": "Interface and the systems behind it, reviewed in slices."
+   },
+   {
+    "when": "Final week",
+    "title": "Release",
+    "text": "Checks, launch, and the first round of fixes."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Do you rebuild existing sites?",
+    "a": "Yes. We keep what is working, replace what is slowing you down, and move content across with a plan instead of a surprise."
+   },
+   {
+    "q": "Can my team edit the content?",
+    "a": "Yes. The editing path is part of the build, whether that is a CMS, a simple admin, or files your team already understands."
+   }
+  ]
+ },
+ {
+  "slug": "ai-development",
+  "title": "AI Development",
+  "description": "Product features that use a model for a specific job: drafts, search, classification, or support, with a way to review the output.",
+  "category": "AI & automation",
+  "h1": "AI features with a job, a boundary, and a review.",
+  "intro": "I add model-backed features to a product you already have, or build the small product around one. The model is a worker, not the whole company.",
+  "timeline": "2–8 weeks",
+  "technology": "OpenAI",
+  "updated": "24 Sep 2026",
+  "reading": "6 min",
+  "overview": "Useful AI work is a narrow task with examples, a prompt or a tool call, and a place for a human to correct it. I build that into your product instead of a disconnected chat window.",
+  "problem": "A chatbot is added because it is expected. It answers with confidence, cannot see your data, and nobody knows when it is wrong.",
+  "solution": "I define the task, connect only the data that task needs, and show the output where a person can accept or edit it. Logs tell you what the model did.",
+  "features": [
+   {
+    "title": "A single job",
+    "text": "Draft, classify, extract, or answer from your own content. Not an open-ended persona."
+   },
+   {
+    "title": "Your content, not the public internet",
+    "text": "The model sees the documents or records you choose."
+   },
+   {
+    "title": "A review step",
+    "text": "Someone can correct the output before it reaches a customer, when that matters."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Discovery",
+    "text": "We pin down the outcome, the constraints, and what the first release has to do."
+   },
+   {
+    "title": "Planning",
+    "text": "I turn that into a scope, a sequence, and the technical approach."
+   },
+   {
+    "title": "Development",
+    "text": "I build in small slices you can review, on the stack this service uses."
+   },
+   {
+    "title": "Testing",
+    "text": "We check the flows that matter before anything is treated as finished."
+   },
+   {
+    "title": "Launch",
+    "text": "I ship it, watch the first days, and leave you with a clear way to change it."
+   }
+  ],
+  "stack": [
+   "OpenAI",
+   "Claude",
+   "TypeScript",
+   "Next.js",
+   "PostgreSQL"
+  ],
+  "benefits": [
+   {
+    "title": "You can tell if it works",
+    "text": "The task has examples, so quality is visible."
+   },
+   {
+    "title": "Costs stay bounded",
+    "text": "Calls are tied to a feature, not an unlimited chat."
+   },
+   {
+    "title": "It lives in the product",
+    "text": "Users do not leave the workflow to paste text into another tool."
+   }
+  ],
+  "deliverables": [
+   "The feature in your product",
+   "Prompt and tool setup",
+   "A log of runs",
+   "Notes on how to change the task"
+  ],
+  "plan": [
+   {
+    "when": "Week 1",
+    "title": "Task",
+    "text": "Examples of good and bad output, and the data the model may see."
+   },
+   {
+    "when": "Middle",
+    "title": "Build",
+    "text": "The feature, the review UI, and the logs."
+   },
+   {
+    "when": "End",
+    "title": "Tune",
+    "text": "A pass on real examples before it is the default."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Which model do you use?",
+    "a": "OpenAI or Claude, chosen for the task and the budget. The product code does not depend on a single vendor more than it has to."
+   },
+   {
+    "q": "Will it train on our data?",
+    "a": "I use the provider APIs in a way that sends only what the feature needs. We confirm the provider's data terms before launch."
+   }
+  ]
+ },
+ {
+  "slug": "technical-consulting",
+  "title": "Technical Consulting",
+  "description": "A practical read on architecture, stack, and the next build, written so a founder or a team can act on it.",
+  "category": "Consulting",
+  "h1": "Technical consulting before the expensive rewrite.",
+  "intro": "I review the product, the stack, and the plan, then leave you with a sequence you can build. Not a slide deck that avoids the hard part.",
+  "timeline": "1–3 weeks",
+  "technology": "Architecture",
+  "updated": "24 Sep 2026",
+  "reading": "5 min",
+  "overview": "Consulting is for a decision: what to build next, whether to rewrite, which stack to keep, or how to split a system that has tangled. The output is a written recommendation and a sequence.",
+  "problem": "The team is busy shipping and the architecture questions keep getting postponed. A rewrite gets proposed because the current code feels uncomfortable, not because anyone mapped the cost.",
+  "solution": "I read the code and the product, talk to the people who operate it, and write what to keep, what to change, and in what order. If a rebuild is the wrong spend, I will say that.",
+  "features": [
+   {
+    "title": "A written recommendation",
+    "text": "The decision, the reasons, and the risks in plain language."
+   },
+   {
+    "title": "A sequence",
+    "text": "What to do first so the team is not asked to boil the ocean."
+   },
+   {
+    "title": "Stack honesty",
+    "text": "Keep the tools that fit. Replace the ones that are costing you."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Discovery",
+    "text": "We pin down the outcome, the constraints, and what the first release has to do."
+   },
+   {
+    "title": "Planning",
+    "text": "I turn that into a scope, a sequence, and the technical approach."
+   },
+   {
+    "title": "Development",
+    "text": "I build in small slices you can review, on the stack this service uses."
+   },
+   {
+    "title": "Testing",
+    "text": "We check the flows that matter before anything is treated as finished."
+   },
+   {
+    "title": "Launch",
+    "text": "I ship it, watch the first days, and leave you with a clear way to change it."
+   }
+  ],
+  "stack": [
+   "Next.js",
+   "Node.js",
+   "PostgreSQL",
+   "AWS",
+   "Vercel"
+  ],
+  "benefits": [
+   {
+    "title": "A decision, not a tour",
+    "text": "You leave with a direction."
+   },
+   {
+    "title": "The team can execute it",
+    "text": "The sequence is sized for the people you have."
+   },
+   {
+    "title": "Optional build help",
+    "text": "I can stay and implement the first slice, or stop at the writing."
+   }
+  ],
+  "deliverables": [
+   "Written recommendation",
+   "Suggested sequence",
+   "Risks and what you are choosing not to do",
+   "A call to walk through it"
+  ],
+  "plan": [
+   {
+    "when": "First days",
+    "title": "Read",
+    "text": "Code, deploys, and a conversation with the people who feel the pain."
+   },
+   {
+    "when": "Next",
+    "title": "Write",
+    "text": "The recommendation and the sequence."
+   },
+   {
+    "when": "End",
+    "title": "Walk through",
+    "text": "A call so the writing is not misread."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is this an audit with a score?",
+    "a": "No. It is a recommendation tied to your product. I will not hand you a generic checklist with a grade."
+   },
+   {
+    "q": "Do you have to build it afterwards?",
+    "a": "No. The writing is useful on its own. Building the first slice is a separate agreement."
+   }
+  ]
+ },
+ {
+  "slug": "wordpress-development",
+  "title": "WordPress Development",
+  "description": "WordPress builds and repairs for teams that need editors to publish without breaking the front end.",
+  "category": "Commerce & CMS",
+  "h1": "WordPress development your editors can live with.",
+  "intro": "Themes, custom blocks, and WooCommerce when a store belongs in WordPress. The goal is a site the team can update on a Tuesday.",
+  "timeline": "2–6 weeks",
+  "technology": "WordPress",
+  "updated": "24 Sep 2026",
+  "reading": "5 min",
+  "overview": "WordPress is the right tool when content editors are the main users. I build or repair the theme, the fields, and the checkout so publishing does not require a developer for every sentence.",
+  "problem": "A theme from a marketplace looks complete until you try to change a section. Then every edit is a shortcode, a plugin conflict, or a broken layout.",
+  "solution": "I use a small set of blocks and fields that match the real pages, keep plugins to the ones you need, and make the editor preview close to the live page.",
+  "features": [
+   {
+    "title": "Editor-first templates",
+    "text": "The blocks on the page are the blocks in the editor."
+   },
+   {
+    "title": "WooCommerce when you sell",
+    "text": "Products, payments, and the account area, wired carefully."
+   },
+   {
+    "title": "A quieter plugin list",
+    "text": "Fewer plugins means fewer updates that take the site down."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Discovery",
+    "text": "We pin down the outcome, the constraints, and what the first release has to do."
+   },
+   {
+    "title": "Planning",
+    "text": "I turn that into a scope, a sequence, and the technical approach."
+   },
+   {
+    "title": "Development",
+    "text": "I build in small slices you can review, on the stack this service uses."
+   },
+   {
+    "title": "Testing",
+    "text": "We check the flows that matter before anything is treated as finished."
+   },
+   {
+    "title": "Launch",
+    "text": "I ship it, watch the first days, and leave you with a clear way to change it."
+   }
+  ],
+  "stack": [
+   "WordPress",
+   "PHP",
+   "WooCommerce",
+   "ACF"
+  ],
+  "benefits": [
+   {
+    "title": "Editors stay in WordPress",
+    "text": "They do not need a developer to publish a page that already has a pattern."
+   },
+   {
+    "title": "Fewer surprises on update day",
+    "text": "The theme is yours, not a black box from a marketplace."
+   },
+   {
+    "title": "Checkout that matches the brand",
+    "text": "The store does not look like a different website."
+   }
+  ],
+  "deliverables": [
+   "Theme or child theme",
+   "Editor patterns",
+   "Staging and launch",
+   "A short plugin list and why each one is there"
+  ],
+  "plan": [
+   {
+    "when": "Days 1–4",
+    "title": "Audit or start",
+    "text": "What stays, what is replaced, and the page list."
+   },
+   {
+    "when": "Following weeks",
+    "title": "Build",
+    "text": "Templates, fields, and store flows."
+   },
+   {
+    "when": "End",
+    "title": "Handoff",
+    "text": "Editor walkthrough and launch."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can you work on a site that is already live?",
+    "a": "Yes. Changes happen on a staging copy. The live site moves when the new templates are ready."
+   },
+   {
+    "q": "Do you support WooCommerce payments?",
+    "a": "Yes, including gateways such as Stripe. The payment setup is part of the scope when the store needs it."
+   }
+  ]
+ },
+ {
+  "slug": "api-development",
+  "title": "API Development",
+  "description": "APIs and integrations that move data between your product and the tools around it, with errors you can see.",
+  "category": "Product engineering",
+  "h1": "APIs and integrations with a contract you can read.",
+  "intro": "REST endpoints, webhooks, and third-party connections. Stripe, CRMs, and internal tools included when they are part of the job.",
+  "timeline": "2–6 weeks",
+  "technology": "Node.js",
+  "updated": "24 Sep 2026",
+  "reading": "5 min",
+  "overview": "I build the boundary between systems: the endpoints your app calls, the webhooks other tools call, and the mapping between their data and yours.",
+  "problem": "Integrations start as a script. Then a field changes, a webhook is missed, and the only record of what happened is a log nobody can search.",
+  "solution": "Each connection has a written shape, retries where they help, and a stored result so you can see what was sent and what came back.",
+  "features": [
+   {
+    "title": "A readable contract",
+    "text": "The inputs and outputs are documented next to the code."
+   },
+   {
+    "title": "Webhooks you can replay",
+    "text": "A failed delivery can be inspected and sent again."
+   },
+   {
+    "title": "Third-party care",
+    "text": "Stripe, CRMs, and similar tools are connected with their failure states in mind."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Discovery",
+    "text": "We pin down the outcome, the constraints, and what the first release has to do."
+   },
+   {
+    "title": "Planning",
+    "text": "I turn that into a scope, a sequence, and the technical approach."
+   },
+   {
+    "title": "Development",
+    "text": "I build in small slices you can review, on the stack this service uses."
+   },
+   {
+    "title": "Testing",
+    "text": "We check the flows that matter before anything is treated as finished."
+   },
+   {
+    "title": "Launch",
+    "text": "I ship it, watch the first days, and leave you with a clear way to change it."
+   }
+  ],
+  "stack": [
+   "Node.js",
+   "TypeScript",
+   "PostgreSQL",
+   "Stripe"
+  ],
+  "benefits": [
+   {
+    "title": "Other developers can join",
+    "text": "The boundary is documented."
+   },
+   {
+    "title": "Failures are data",
+    "text": "You can see the payload, not just a red light."
+   },
+   {
+    "title": "The product stays in charge",
+    "text": "External tools do not become the only copy of your data."
+   }
+  ],
+  "deliverables": [
+   "API or integration",
+   "Request and response notes",
+   "Webhook handling",
+   "A way to inspect failures"
+  ],
+  "plan": [
+   {
+    "when": "Days 1–4",
+    "title": "Contract",
+    "text": "The data, the auth, and the failure cases."
+   },
+   {
+    "when": "Following weeks",
+    "title": "Build",
+    "text": "Endpoints, webhooks, and storage."
+   },
+   {
+    "when": "End",
+    "title": "Prove",
+    "text": "A run against the real service in a safe mode, then production."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Do you design public APIs for other companies to call?",
+    "a": "Yes. Auth, versioning, and a short reference are part of that work."
+   },
+   {
+    "q": "Can you connect a tool we already use?",
+    "a": "If it has an API or webhooks, usually yes. I will say so after looking at their docs, before the build starts."
+   }
+  ]
+ },
+ {
+  "slug": "saas-development",
+  "title": "SaaS Development",
+  "description": "Multi-tenant product foundations: accounts, billing, and the first workflows your customers pay for.",
+  "category": "Product engineering",
+  "h1": "SaaS development from the first paying workflow.",
+  "intro": "Accounts, permissions, billing, and the screens that deliver the product. Built so the second customer is not a special case.",
+  "timeline": "6–14 weeks",
+  "technology": "Next.js",
+  "updated": "24 Sep 2026",
+  "reading": "7 min",
+  "overview": "A SaaS build is the product loop: sign up, do the valuable thing, pay, and come back. I build that loop before the surrounding dashboards.",
+  "problem": "Early SaaS products collect screens. Billing is a mock, permissions are an if-statement, and the first real customer forces a rewrite.",
+  "solution": "I start with tenancy, auth, and the core workflow. Stripe billing is real. The admin view is only what you need to support customers.",
+  "features": [
+   {
+    "title": "Accounts and roles",
+    "text": "People belong to a workspace. Access is explicit."
+   },
+   {
+    "title": "Billing with Stripe",
+    "text": "Plans, checkout, and the states a subscription can be in."
+   },
+   {
+    "title": "The core workflow",
+    "text": "The job the customer hired the product to do, shipped as a usable path."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Discovery",
+    "text": "We pin down the outcome, the constraints, and what the first release has to do."
+   },
+   {
+    "title": "Planning",
+    "text": "I turn that into a scope, a sequence, and the technical approach."
+   },
+   {
+    "title": "Development",
+    "text": "I build in small slices you can review, on the stack this service uses."
+   },
+   {
+    "title": "Testing",
+    "text": "We check the flows that matter before anything is treated as finished."
+   },
+   {
+    "title": "Launch",
+    "text": "I ship it, watch the first days, and leave you with a clear way to change it."
+   }
+  ],
+  "stack": [
+   "Next.js",
+   "TypeScript",
+   "PostgreSQL",
+   "Prisma",
+   "Stripe",
+   "Vercel"
+  ],
+  "benefits": [
+   {
+    "title": "The second customer works",
+    "text": "Data is separated by account from the start."
+   },
+   {
+    "title": "Money is not a prototype",
+    "text": "Checkout and webhooks are part of the build."
+   },
+   {
+    "title": "Support is possible",
+    "text": "You can see an account and help without a database tour."
+   }
+  ],
+  "deliverables": [
+   "Authenticated product",
+   "Billing integration",
+   "Core workflow",
+   "Deployment and a short runbook"
+  ],
+  "plan": [
+   {
+    "when": "Weeks 1–2",
+    "title": "Loop",
+    "text": "Auth, tenancy, and the smallest useful workflow."
+   },
+   {
+    "when": "Middle",
+    "title": "Product",
+    "text": "The screens, data, and billing around that workflow."
+   },
+   {
+    "when": "End",
+    "title": "Operate",
+    "text": "Launch, monitoring, and how to support an account."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Do you build the whole company, or the product?",
+    "a": "The product. Marketing sites can be part of the same codebase when you want them, but the priority is the thing customers log into."
+   },
+   {
+    "q": "Which database do you use?",
+    "a": "PostgreSQL is the default. If you already run something else, I will use it when it fits."
+   }
+  ]
+ },
+ {
+  "slug": "nextjs-development",
+  "title": "Next.js Development",
+  "description": "Next.js applications with a clear App Router structure, fast pages, and a backend that is not bolted on later.",
+  "category": "Product engineering",
+  "h1": "Next.js development for products that need to stay fast.",
+  "intro": "I use the App Router, server rendering, and TypeScript so the product is quick to load and straightforward to extend.",
+  "timeline": "3–8 weeks",
+  "technology": "Next.js",
+  "updated": "24 Sep 2026",
+  "reading": "6 min",
+  "overview": "Next.js is the default I reach for when a product needs marketing pages, an application, and a deployment story in one place. This service is the build itself: routes, data, UI, and release.",
+  "problem": "Teams adopt Next.js and then fight it. Client components everywhere, data fetched twice, and a folder structure nobody wants to open six months later.",
+  "solution": "I keep server components as the default, put client code only where the browser is required, and structure routes so a new page has an obvious home.",
+  "features": [
+   {
+    "title": "App Router structure",
+    "text": "Layouts, loading states, and route groups that match how the product is organized."
+   },
+   {
+    "title": "Typed data boundaries",
+    "text": "The shape of the data is explicit where it enters the UI."
+   },
+   {
+    "title": "Deployed on Vercel",
+    "text": "Preview deployments so you can review a change before it is the live site."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Discovery",
+    "text": "We pin down the outcome, the constraints, and what the first release has to do."
+   },
+   {
+    "title": "Planning",
+    "text": "I turn that into a scope, a sequence, and the technical approach."
+   },
+   {
+    "title": "Development",
+    "text": "I build in small slices you can review, on the stack this service uses."
+   },
+   {
+    "title": "Testing",
+    "text": "We check the flows that matter before anything is treated as finished."
+   },
+   {
+    "title": "Launch",
+    "text": "I ship it, watch the first days, and leave you with a clear way to change it."
+   }
+  ],
+  "stack": [
+   "Next.js",
+   "React",
+   "TypeScript",
+   "Tailwind",
+   "Vercel"
+  ],
+  "benefits": [
+   {
+    "title": "Less client JavaScript",
+    "text": "Pages stay light because the server does the work it should."
+   },
+   {
+    "title": "Reviews are concrete",
+    "text": "You click through a preview, not a slide."
+   },
+   {
+    "title": "A path for the next feature",
+    "text": "New routes follow the same pattern as the first ones."
+   }
+  ],
+  "deliverables": [
+   "Next.js application",
+   "Shared UI and layout",
+   "Preview and production deploys",
+   "Notes on the route structure"
+  ],
+  "plan": [
+   {
+    "when": "Week 1",
+    "title": "Foundation",
+    "text": "App shell, type setup, and the first real route."
+   },
+   {
+    "when": "Middle weeks",
+    "title": "Product",
+    "text": "The screens and data the release depends on."
+   },
+   {
+    "when": "Last days",
+    "title": "Ship",
+    "text": "Performance pass, metadata, and launch."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can you join a Next.js codebase that already exists?",
+    "a": "Yes. I start by reading how routes and data work today, then change the part you hired me for without a rewrite you did not ask for."
+   },
+   {
+    "q": "Do you use the App Router?",
+    "a": "Yes, for new work. If the project is still on the older pages router, I will say so before moving anything."
+   }
+  ]
+ },
+ {
+  "slug": "shopify",
+  "title": "Shopify",
+  "description": "Shopify themes and storefront changes for catalogues that need to convert without a custom platform.",
+  "category": "Commerce & CMS",
+  "h1": "Shopify storefronts built around the catalogue.",
+  "intro": "Theme work, product templates, and checkout-adjacent flows. Shopify stays the system of record. The storefront stops fighting it.",
+  "timeline": "2–6 weeks",
+  "technology": "Shopify",
+  "updated": "24 Sep 2026",
+  "reading": "5 min",
+  "overview": "I use Shopify when the business wants hosted commerce, inventory, and payments without operating its own stack. The work is the theme, the product story, and the pieces around checkout.",
+  "problem": "A stock theme plus a dozen apps makes the product page slow and the brand look accidental. Merchandising becomes a fight with sections that were not designed for your catalogue.",
+  "solution": "I shape the product, collection, and cart templates around how you actually sell, and I keep apps to the ones that earn their place.",
+  "features": [
+   {
+    "title": "Product templates that match the range",
+    "text": "Variants, media, and details sit where a buyer expects them."
+   },
+   {
+    "title": "A calmer theme",
+    "text": "Sections your team can rearrange without breaking the page."
+   },
+   {
+    "title": "Checkout stays Shopify",
+    "text": "Payments and orders remain on the platform you already trust."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Discovery",
+    "text": "We pin down the outcome, the constraints, and what the first release has to do."
+   },
+   {
+    "title": "Planning",
+    "text": "I turn that into a scope, a sequence, and the technical approach."
+   },
+   {
+    "title": "Development",
+    "text": "I build in small slices you can review, on the stack this service uses."
+   },
+   {
+    "title": "Testing",
+    "text": "We check the flows that matter before anything is treated as finished."
+   },
+   {
+    "title": "Launch",
+    "text": "I ship it, watch the first days, and leave you with a clear way to change it."
+   }
+  ],
+  "stack": [
+   "Shopify",
+   "Liquid",
+   "Stripe"
+  ],
+  "benefits": [
+   {
+    "title": "You keep Shopify admin",
+    "text": "Products, orders, and discounts stay where your team already works."
+   },
+   {
+    "title": "Faster product pages",
+    "text": "Less app noise on the pages people buy from."
+   },
+   {
+    "title": "A theme you can edit",
+    "text": "The next campaign does not require a rebuild."
+   }
+  ],
+  "deliverables": [
+   "Theme updates or a custom theme",
+   "Product and collection templates",
+   "App review",
+   "Launch checklist"
+  ],
+  "plan": [
+   {
+    "when": "Week 1",
+    "title": "Catalogue",
+    "text": "How products, collections, and the cart should behave."
+   },
+   {
+    "when": "Middle",
+    "title": "Theme",
+    "text": "Templates and the sections the team will reuse."
+   },
+   {
+    "when": "End",
+    "title": "Launch",
+    "text": "Checks on checkout, taxes, and the live theme."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Do you migrate a store onto Shopify?",
+    "a": "Yes, when the catalogue and orders have a clear source. We plan the cutover so the shop is not offline longer than it needs to be."
+   },
+   {
+    "q": "Can you build a headless storefront?",
+    "a": "Yes, with a Next.js front and Shopify as the commerce backend, when the theme is no longer enough."
+   }
+  ]
+ },
+ {
+  "slug": "webflow",
+  "title": "Webflow",
+  "description": "Webflow sites for marketing teams that want visual control and a CMS that matches the design.",
+  "category": "Commerce & CMS",
+  "h1": "Webflow sites that stay editable after launch.",
+  "intro": "Marketing pages, CMS collections, and interactions, structured so a designer or marketer can publish without breaking the layout.",
+  "timeline": "2–5 weeks",
+  "technology": "Webflow",
+  "updated": "24 Sep 2026",
+  "reading": "5 min",
+  "overview": "Webflow fits marketing sites and content-led brands. I set up the layout system, the CMS, and the interactions so the site looks considered and the team can add pages later.",
+  "problem": "A Webflow project becomes a stack of one-off sections. The next landing page takes as long as the first because nothing was built to be reused.",
+  "solution": "I build a small system of classes, components, and CMS templates first, then the pages. New campaigns reuse that system.",
+  "features": [
+   {
+    "title": "Reusable components",
+    "text": "Nav, sections, and cards are components, not copies."
+   },
+   {
+    "title": "CMS that matches the design",
+    "text": "Collections have the fields the templates actually use."
+   },
+   {
+    "title": "Interactions with restraint",
+    "text": "Motion supports the page. It does not delay it."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Discovery",
+    "text": "We pin down the outcome, the constraints, and what the first release has to do."
+   },
+   {
+    "title": "Planning",
+    "text": "I turn that into a scope, a sequence, and the technical approach."
+   },
+   {
+    "title": "Development",
+    "text": "I build in small slices you can review, on the stack this service uses."
+   },
+   {
+    "title": "Testing",
+    "text": "We check the flows that matter before anything is treated as finished."
+   },
+   {
+    "title": "Launch",
+    "text": "I ship it, watch the first days, and leave you with a clear way to change it."
+   }
+  ],
+  "stack": [
+   "Webflow",
+   "Figma"
+  ],
+  "benefits": [
+   {
+    "title": "Marketing can publish",
+    "text": "New posts and landing pages use templates that already fit."
+   },
+   {
+    "title": "The file stays tidy",
+    "text": "Classes have names. The project is not a mystery."
+   },
+   {
+    "title": "A path to custom code later",
+    "text": "If a feature outgrows Webflow, we can move that part without throwing the site away."
+   }
+  ],
+  "deliverables": [
+   "Webflow project",
+   "CMS collections",
+   "Component library",
+   "Editor notes"
+  ],
+  "plan": [
+   {
+    "when": "Week 1",
+    "title": "System",
+    "text": "Type, color, and the components pages will share."
+   },
+   {
+    "when": "Next weeks",
+    "title": "Pages",
+    "text": "The marketing pages and CMS templates."
+   },
+   {
+    "when": "End",
+    "title": "Publish",
+    "text": "Domain, forms, and a walkthrough."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can you take over an existing Webflow project?",
+    "a": "Yes. I clean the class list only where it blocks the work you asked for."
+   },
+   {
+    "q": "Do forms go to email?",
+    "a": "Webflow forms can notify your inbox. If you need them in another tool, that connection is part of the scope."
+   }
+  ]
+ },
+ {
+  "slug": "automation",
+  "title": "Automation",
+  "description": "Workflows that move data between the tools you already pay for, with a person in the loop where judgment matters.",
+  "category": "AI & automation",
+  "h1": "Automation for the work your team repeats every week.",
+  "intro": "I connect the systems you already use so leads, orders, files, and notifications move without someone copying them by hand.",
+  "timeline": "1–4 weeks",
+  "technology": "Node.js",
+  "updated": "24 Sep 2026",
+  "reading": "5 min",
+  "overview": "Automation is a workflow with a trigger, a few steps, and a failure you can see. I build those for operations that are currently a spreadsheet and a memory.",
+  "problem": "The same information is typed into three tools. When someone is out, the process stops, and nobody can tell which copy is right.",
+  "solution": "I pick the system of record, then automate the copies and the notifications. Failures are visible. A person still handles the steps that need judgment.",
+  "features": [
+   {
+    "title": "A named trigger",
+    "text": "A form, a payment, a new row, or a webhook starts the workflow."
+   },
+   {
+    "title": "Visible failures",
+    "text": "When a step breaks, you can see it and retry it."
+   },
+   {
+    "title": "A human where it matters",
+    "text": "Approval stays with a person when the cost of a mistake is high."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Discovery",
+    "text": "We pin down the outcome, the constraints, and what the first release has to do."
+   },
+   {
+    "title": "Planning",
+    "text": "I turn that into a scope, a sequence, and the technical approach."
+   },
+   {
+    "title": "Development",
+    "text": "I build in small slices you can review, on the stack this service uses."
+   },
+   {
+    "title": "Testing",
+    "text": "We check the flows that matter before anything is treated as finished."
+   },
+   {
+    "title": "Launch",
+    "text": "I ship it, watch the first days, and leave you with a clear way to change it."
+   }
+  ],
+  "stack": [
+   "Node.js",
+   "Webhooks",
+   "PostgreSQL"
+  ],
+  "benefits": [
+   {
+    "title": "Less retyping",
+    "text": "The record is created once."
+   },
+   {
+    "title": "The process survives vacation",
+    "text": "It is not stored in one person's inbox."
+   },
+   {
+    "title": "You can change a step",
+    "text": "The workflow is code or a clear diagram, not a mystery."
+   }
+  ],
+  "deliverables": [
+   "Working workflow",
+   "Error visibility",
+   "A short description of each step",
+   "A way to retry a failed run"
+  ],
+  "plan": [
+   {
+    "when": "Days 1–3",
+    "title": "Map",
+    "text": "The current steps, the system of record, and the exceptions."
+   },
+   {
+    "when": "Following days",
+    "title": "Automate",
+    "text": "The happy path and the failures."
+   },
+   {
+    "when": "End",
+    "title": "Hand over",
+    "text": "You run it once with me watching."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Do you use Zapier or custom code?",
+    "a": "Whichever fits the volume and the failure modes. Simple chains can stay in a tool you already have. Anything that needs history or care becomes code."
+   },
+   {
+    "q": "Can this include an AI step?",
+    "a": "Yes, when a model is the right worker for a draft or a classification. A person can still approve the result."
+   }
+  ]
+ }
+]

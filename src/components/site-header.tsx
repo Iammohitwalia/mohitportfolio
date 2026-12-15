@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { NAV, UPWORK } from "@/lib/data";
 import { Btn, Logo, cx } from "@/components/ui";
@@ -47,7 +48,7 @@ const THEME: Record<
   },
 };
 
-export function SiteHeader({ variant }: { variant: Variant }) {
+export function SiteHeader({ variant, active }: { variant: Variant; active?: string }) {
   const [open, setOpen] = useState(false);
   const t = THEME[variant];
 
@@ -64,9 +65,17 @@ export function SiteHeader({ variant }: { variant: Variant }) {
         <Logo />
         <nav aria-label="Main" className={cx("hidden gap-x-7 text-[15px] font-medium md:flex", t.nav)}>
           {NAV.map((n) => (
-            <a key={n.href} href={n.href} className="py-3 no-underline hover:opacity-75">
+            <Link
+              key={n.href}
+              href={n.href}
+              aria-current={active === n.label ? "page" : undefined}
+              className={cx(
+                "border-b-2 py-3 no-underline hover:opacity-75",
+                active === n.label ? "border-lime font-semibold" : "border-transparent",
+              )}
+            >
               {n.label}
-            </a>
+            </Link>
           ))}
         </nav>
         <div className="hidden md:block">
@@ -105,7 +114,7 @@ export function SiteHeader({ variant }: { variant: Variant }) {
         >
           <nav aria-label="Mobile" className="flex flex-col">
             {NAV.map((n) => (
-              <a
+              <Link
                 key={n.href}
                 href={n.href}
                 onClick={() => setOpen(false)}
@@ -115,7 +124,7 @@ export function SiteHeader({ variant }: { variant: Variant }) {
                 )}
               >
                 {n.label}
-              </a>
+              </Link>
             ))}
           </nav>
           <div className="mt-5">

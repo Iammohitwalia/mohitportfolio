@@ -1,36 +1,119 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<p align="center">
+  <img src="public/og.png" alt="Mohit Walia, full stack developer" width="100%" />
+</p>
 
-## Getting Started
+<h1 align="center">Mohit Walia: Portfolio</h1>
 
-First, run the development server:
+<p align="center">
+  A fast, responsive developer portfolio built with <b>Next.js</b>, <b>React</b> and <b>Tailwind CSS</b>.<br />
+  Live at <a href="https://ckip.vercel.app/">ckip.vercel.app</a>
+</p>
+
+---
+
+## Overview
+
+This is the portfolio of **Mohit Walia**, a full stack developer and Upwork Top Rated Plus freelancer (250+ projects, 100% job success) who designs and builds web apps, AI solutions and automation systems.
+
+The site is built around an **Ink and Lime** brand: near-black and paper surfaces with a lime accent, Space Grotesk headings and Inter body text. It ships **three homepage designs** from one codebase, plus a full set of inner pages.
+
+| Route | What it is |
+| --- | --- |
+| `/` | **Bento**: the main homepage (light and dark zig-zag bento layout) |
+| `/v1` | **Spotlight**: dark hero with a lime arch portrait |
+| `/v3` | **Big type**: oversized typography, full-width project tiles |
+| `/about` | About, story, journey, values, tech stack |
+| `/services` | Filterable and searchable list of 10 services |
+| `/services/[slug]` | One page per service (overview, problem, solution, process, deliverables, FAQ) |
+| `/blog`, `/blog/[slug]` | 12 posts with category filter, table of contents and related posts |
+| `/faq` | Grouped questions and answers |
+| `/contact` | Contact details and a project enquiry form |
+| `/privacy`, `/terms` | Legal pages |
+
+Switch between the three homepage designs with the **Design** links next to the copyright line in the footer.
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/home-bento.jpg" alt="Bento homepage" /><br /><sub><b>Bento</b> (<code>/</code>)</sub></td>
+    <td width="50%"><img src="docs/home-spotlight.jpg" alt="Spotlight homepage" /><br /><sub><b>Spotlight</b> (<code>/v1</code>)</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/home-bigtype.jpg" alt="Big type homepage" /><br /><sub><b>Big type</b> (<code>/v3</code>)</sub></td>
+    <td width="50%"><img src="docs/about.jpg" alt="About page" /><br /><sub><b>About</b></sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/services.jpg" alt="Services page" /><br /><sub><b>Services</b></sub></td>
+    <td width="50%"><img src="docs/blog-post.jpg" alt="Blog post" /><br /><sub><b>Blog post</b></sub></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="docs/mobile-home.jpg" alt="Mobile homepage" width="260" />
+  &nbsp;&nbsp;
+  <img src="docs/mobile-service.jpg" alt="Mobile service page" width="260" />
+</p>
+
+## Features
+
+- Three homepage designs sharing one data layer
+- Fully responsive: desktop, tablet and mobile, with a mobile menu
+- Static generation for every page, including 10 service pages and 12 blog posts
+- Services list with category filter and search; blog with category filter
+- Contact form that opens WhatsApp with the enquiry filled in. Nothing is stored on the site, and no phone number or email is shown on any page
+- SEO: metadata, Open Graph and Twitter cards, `sitemap.xml`, `robots.txt`
+- App icons: favicon, SVG icon, Apple touch icon, and a web app manifest
+- No tracking cookies and no analytics
+
+## Tech stack
+
+- [Next.js 16](https://nextjs.org/docs) (App Router, static generation)
+- React 19 and TypeScript
+- Tailwind CSS 4
+- Fonts through `@fontsource-variable` (Space Grotesk, Inter), self-hosted
+- Deployed on [Vercel](https://vercel.com)
+
+## Getting started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # production build
+npm run start    # serve the production build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Project structure
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+src/
+  app/               Routes (pages, metadata, sitemap, robots, manifest, icons)
+  components/        Shared UI: header, footer, buttons, inner-page building blocks
+  versions/          The three homepage designs (bento, spotlight, bigtype)
+  content/           Services, blog posts and legal copy as JSON
+  lib/               Site data (nav, projects, stats), content helpers, contact config
+public/
+  me.webp            Portrait cutout used in hero cards
+  img/               Photos for inner pages
+  og.png             Social sharing image
+  work/              Project screenshots
+docs/                Screenshots used in this README
+scripts/
+  build-content.py   Rebuilds src/content/*.json from the exported site copy
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Editing content
 
-## Learn More
+- **Homepage copy, projects, stats, nav:** `src/lib/data.ts`
+- **Services and blog posts:** `src/content/services.json` and `src/content/posts.json`
+- **FAQ answers:** `src/lib/content.ts`
+- **Privacy and terms:** `src/content/legal.json`
+- **Upwork link:** `UPWORK` in `src/lib/data.ts`
 
-To learn more about Next.js, take a look at the following resources:
+## Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Pushing to `main` deploys to Vercel. The production URL is set in `SITE_URL` (`src/lib/data.ts`) and is used for canonical links, the sitemap and social cards.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Licence
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The code and content in this repository belong to Mohit Walia. Please do not copy the site and present it as your own.

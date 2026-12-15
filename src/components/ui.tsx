@@ -1,13 +1,15 @@
 import type { ReactNode } from "react";
 
+import Link from "next/link";
+
 export function cx(...c: (string | false | null | undefined)[]) {
   return c.filter(Boolean).join(" ");
 }
 
 export function Logo({ className = "" }: { className?: string }) {
   return (
-    <a
-      href="#top"
+    <Link
+      href="/"
       aria-label="Mohit Walia home"
       className={cx("flex items-center gap-3 no-underline", className)}
     >
@@ -29,7 +31,7 @@ export function Logo({ className = "" }: { className?: string }) {
       <span className="font-display text-[20px] font-bold md:text-[23px]">
         mohit walia
       </span>
-    </a>
+    </Link>
   );
 }
 
@@ -57,8 +59,9 @@ export function Btn({
   block?: boolean;
 }) {
   const external = href.startsWith("http");
+  const Tag = external || href.startsWith("#") ? "a" : Link;
   return (
-    <a
+    <Tag
       href={href}
       {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       className={cx(
@@ -69,7 +72,7 @@ export function Btn({
       )}
     >
       {children}
-    </a>
+    </Tag>
   );
 }
 
