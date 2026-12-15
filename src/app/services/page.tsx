@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { FAQ_SERVICES, SERVICE_LIST } from "@/lib/content";
-import { UPWORK } from "@/lib/data";
+import { CHAT } from "@/lib/data";
 import { Btn, Section } from "@/components/ui";
 import { FaqList, InnerPage, Mark, PageHero, SectionHead, StatCard, IconDot } from "@/components/inner";
 import { ServicesBrowser } from "@/components/services-browser";
@@ -29,7 +29,7 @@ export default function Page() {
         chip="Services"
         title={<>Services that help businesses <Mark>build, scale</Mark> and automate.</>}
         text="Product engineering, commerce platforms, and the automation around them. Each engagement is scoped around a release you can use, not a catalogue of hours."
-        buttons={<><Btn href="#grid" tone="ink">View services</Btn><Btn href={UPWORK} tone="outline-ink">Book a consultation</Btn></>}
+        buttons={<><Btn href="#grid" tone="ink">View services</Btn><Btn href={CHAT} tone="outline-ink">Book a consultation</Btn></>}
         below={
           <div className="flex flex-wrap gap-3.5 md:gap-5">
             <StatCard value="250+" label="Projects" tone="ink" />
@@ -86,7 +86,7 @@ export default function Page() {
         </ul>
       </Section>
       <Section id="faq" className="bg-white text-ink">
-        <SectionHead eyebrow="Questions" title="Before we start." text="If your question is not here, send it on Upwork." />
+        <SectionHead eyebrow="Questions" title="Before we start." text="If your question is not here, send it on WhatsApp." />
         <FaqList items={FAQ_SERVICES} />
         <p className="mt-6 text-[15px] text-body">More answers on the <Link href="/faq" className="font-semibold text-ink underline underline-offset-4">FAQ page</Link>.</p>
       </Section>

@@ -7,7 +7,7 @@ import {
   SERVICES,
   STEPS,
   TECH,
-  UPWORK,
+  CHAT,
 } from "@/lib/data";
 import { Btn, Eyebrow, H2, Section, Tags, cx } from "@/components/ui";
 import { SiteHeader } from "@/components/site-header";
@@ -167,7 +167,7 @@ function Services() {
           <H2 className="text-[34px] md:text-[clamp(34px,4.6vw,60px)]">Services I offer</H2>
         </div>
         <div className="hidden md:block">
-          <Btn href={UPWORK} tone="lime" block={false}>Discuss your project →</Btn>
+          <Btn href={CHAT} tone="lime" block={false}>Discuss your project →</Btn>
         </div>
       </div>
       <ul className="m-0 grid list-none grid-flow-dense grid-cols-1 gap-2.5 p-0 sm:grid-cols-2 md:gap-[18px] lg:grid-cols-4">
@@ -176,7 +176,7 @@ function Services() {
           return (
             <li key={s.name} className={cx("flex", c.span)}>
               <a
-                href={UPWORK}
+                href={CHAT}
                 target="_blank"
                 rel="noopener noreferrer"
                 className={cx(
@@ -200,7 +200,7 @@ function Services() {
         })}
       </ul>
       <div className="mt-5 md:hidden">
-        <Btn href={UPWORK} tone="lime">Discuss your project →</Btn>
+        <Btn href={CHAT} tone="lime">Discuss your project →</Btn>
       </div>
     </Section>
   );
@@ -313,11 +313,11 @@ function Cta() {
         <div className="flex-[1_1_420px]">
           <H2 className="text-[36px] md:text-[clamp(36px,5vw,68px)]">Have a project in mind? Let&rsquo;s build it.</H2>
           <p className="mb-0 mt-[18px] max-w-[460px] text-[16px] leading-[1.55] md:text-[18px]">
-            Tell me what you want to ship. I reply on Upwork, usually the same day.
+            Tell me what you want to ship. I reply on WhatsApp, usually the same day.
           </p>
         </div>
         <div className="flex w-full flex-col gap-2.5 sm:w-auto sm:flex-row sm:gap-3">
-          <Btn href={UPWORK} tone="ink">Let&rsquo;s talk</Btn>
+          <Btn href={CHAT} tone="ink">Let&rsquo;s talk</Btn>
           <Btn href="#projects" tone="outline-ink">View my work</Btn>
         </div>
       </div>

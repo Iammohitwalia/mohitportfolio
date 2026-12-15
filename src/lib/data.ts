@@ -1,4 +1,7 @@
-export const UPWORK = "https://www.upwork.com/freelancers/~013acada4d2ae1f464";
+/** Every "let's talk" button opens WhatsApp with this note filled in. */
+export const CHAT =
+  "https://wa.me/917018629215?text=" +
+  encodeURIComponent("Hi Mohit, I found your website and would like to discuss a project.");
 
 export const INTRO =
   "I design and build web apps, AI solutions and automation systems that help businesses grow faster and work smarter.";

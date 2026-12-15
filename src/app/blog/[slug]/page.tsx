@@ -3,7 +3,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import { POSTS, getPost } from "@/lib/content";
-import { UPWORK } from "@/lib/data";
+import { CHAT } from "@/lib/data";
 import { Btn, Section } from "@/components/ui";
 import { Chip, InnerPage, SectionHead } from "@/components/inner";
 import { PostCard } from "@/components/posts-browser";
@@ -100,7 +100,7 @@ export default async function Page({ params }: Props) {
           </div>
           <div className="rounded-[26px] bg-soft p-6 md:rounded-[28px] md:p-7">
             <div className="mb-3.5 font-display text-[23px] font-bold leading-[1.15]">Have a project like this?</div>
-            <Btn href={UPWORK} tone="ink">Start your project</Btn>
+            <Btn href={CHAT} tone="ink">Start your project</Btn>
           </div>
         </aside>
       </Section>

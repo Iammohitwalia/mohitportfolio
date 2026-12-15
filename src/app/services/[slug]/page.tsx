@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SERVICE_LIST, getService } from "@/lib/content";
-import { UPWORK } from "@/lib/data";
+import { CHAT } from "@/lib/data";
 import { Btn, Section, Tags, cx } from "@/components/ui";
 import { FaqList, IconDot, InnerPage, Mark, PageHero, SectionHead } from "@/components/inner";
 import { ServiceCard } from "@/components/service-card";
@@ -43,7 +43,7 @@ export default async function Page({ params }: Props) {
         chip={`Services / ${s.title}`}
         title={<>{words.slice(0, -2).join(" ")} <Mark>{words.slice(-2).join(" ")}</Mark></>}
         text={s.intro}
-        buttons={<><Btn href={UPWORK} tone="ink">Start your project</Btn><Btn href={UPWORK} tone="outline-ink">Chat on Upwork</Btn></>}
+        buttons={<><Btn href={CHAT} tone="ink">Start your project</Btn><Btn href={CHAT} tone="outline-ink">Chat on WhatsApp</Btn></>}
         below={
           <div className="grid grid-cols-2 gap-3 md:flex md:flex-wrap">
             {metaCards.map(([a, b, c]) => (

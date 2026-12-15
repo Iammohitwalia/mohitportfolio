@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { FAQ_CONTACT } from "@/lib/content";
-import { CONTACT, UPWORK } from "@/lib/data";
+import { CONTACT, CHAT } from "@/lib/data";
 import { Btn, Eyebrow, H2, Section, cx } from "@/components/ui";
 import { FaqList, InnerPage, Mark, PageHero, SectionHead } from "@/components/inner";
 import { ContactForm } from "@/components/contact-form";
@@ -38,7 +38,7 @@ export default function Page() {
         chip="Let's connect"
         title={<>Let&rsquo;s build something <Mark>amazing</Mark> together.</>}
         text="I'm available for freelance projects, long-term partnerships, SaaS development, AI solutions, automation, and technical consulting."
-        buttons={<><Btn href={UPWORK} tone="ink">Chat with me on Upwork</Btn><Btn href="#form" tone="outline-ink">Fill the form</Btn></>}
+        buttons={<><Btn href={CHAT} tone="ink">Chat with me on WhatsApp</Btn><Btn href="#form" tone="outline-ink">Fill the form</Btn></>}
         below={
           <dl className="m-0 grid grid-cols-1 gap-3 sm:grid-cols-2 md:gap-4">
             {INFO.map(([a, b, c, href]) => (

@@ -1,4 +1,4 @@
-import { UPWORK } from "@/lib/data";
+import { CHAT } from "@/lib/data";
 import { Btn, Section } from "@/components/ui";
 import { Chip, InnerPage } from "@/components/inner";
 
@@ -37,7 +37,7 @@ export function LegalPage({
                 {s.h}
               </a>
             ))}
-            <div className="mt-5"><Btn href={UPWORK} tone="lime">Ask on Upwork</Btn></div>
+            <div className="mt-5"><Btn href={CHAT} tone="lime">Ask on WhatsApp</Btn></div>
           </nav>
         </aside>
         <div className="flex w-full flex-[2.4_1_640px] flex-col gap-4 md:gap-[18px]">

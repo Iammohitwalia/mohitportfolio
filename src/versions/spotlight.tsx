@@ -8,7 +8,7 @@ import {
   STATS,
   STEPS,
   TECH,
-  UPWORK,
+  CHAT,
 } from "@/lib/data";
 import { Btn, Eyebrow, H2, Section, Tags } from "@/components/ui";
 import { SiteHeader } from "@/components/site-header";
@@ -38,7 +38,7 @@ function Hero() {
           <p className="m-0 max-w-[500px] text-[16.5px] leading-[1.6] text-mute md:text-[18px]">{INTRO}</p>
           <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
             <Btn href="#projects" tone="lime">View my work →</Btn>
-            <Btn href={UPWORK} tone="outline-paper">Let&rsquo;s build together</Btn>
+            <Btn href={CHAT} tone="outline-paper">Let&rsquo;s build together</Btn>
           </div>
         </section>
         <section className="relative mx-auto flex h-[420px] w-full max-w-[440px] flex-[1_1_380px] items-end justify-center md:mx-0 md:h-[clamp(420px,46vw,660px)] md:max-w-none">
@@ -117,7 +117,7 @@ function Services() {
         {SERVICES.map((s, i) => (
           <li key={s.name} className="border-t border-line last:border-b">
             <a
-              href={UPWORK}
+              href={CHAT}
               target="_blank"
               rel="noopener noreferrer"
               className="group flex flex-wrap items-center gap-x-6 gap-y-3 py-5 text-paper no-underline md:py-7"
@@ -215,11 +215,11 @@ function Cta() {
         <div className="flex-[1_1_420px]">
           <H2 className="text-[36px] md:text-[clamp(36px,4.6vw,64px)]">Have a project in mind?</H2>
           <p className="mb-0 mt-4 max-w-[460px] text-[16px] leading-[1.55] text-mute md:text-[18px]">
-            Tell me what you want to ship. I reply on Upwork, usually the same day.
+            Tell me what you want to ship. I reply on WhatsApp, usually the same day.
           </p>
         </div>
         <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
-          <Btn href={UPWORK} tone="lime">Let&rsquo;s talk</Btn>
+          <Btn href={CHAT} tone="lime">Let&rsquo;s talk</Btn>
           <Btn href="#projects" tone="outline-paper">View my work</Btn>
         </div>
       </div>

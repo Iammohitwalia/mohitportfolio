@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { UPWORK } from "@/lib/data";
+import { CHAT } from "@/lib/data";
 import { Btn, Eyebrow, cx } from "@/components/ui";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
@@ -192,7 +192,7 @@ export function BigCta() {
     <section id="contact" className="overflow-hidden bg-ink px-5 py-16 text-center text-paper md:px-[5%] md:py-[clamp(72px,9vw,140px)]">
       <div className="mb-3 text-[14px] font-semibold text-lime">● Available for new projects</div>
       <a
-        href={UPWORK}
+        href={CHAT}
         target="_blank"
         rel="noopener noreferrer"
         className="block font-display text-[clamp(52px,15vw,220px)] font-bold uppercase leading-[0.9] tracking-[-0.05em] text-lime no-underline transition-opacity hover:opacity-80"
@@ -200,10 +200,10 @@ export function BigCta() {
         Let&rsquo;s talk
       </a>
       <p className="mx-auto mb-7 mt-6 max-w-[480px] text-[16px] leading-[1.6] text-[#b9bfb6] md:text-[18px]">
-        Tell me what you want to build. I reply on Upwork, usually the same day.
+        Tell me what you want to build. I reply on WhatsApp, usually the same day.
       </p>
       <div className="mx-auto max-w-[360px]">
-        <Btn href={UPWORK} tone="lime">Start a project →</Btn>
+        <Btn href={CHAT} tone="lime">Start a project →</Btn>
       </div>
     </section>
   );

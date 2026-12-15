@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { NAV, UPWORK } from "@/lib/data";
+import { NAV, CHAT } from "@/lib/data";
 import { Btn, Logo, cx } from "@/components/ui";
 
 type Variant = "bento" | "spotlight" | "bigtype";
@@ -102,7 +102,7 @@ export function SiteHeader({ variant, active }: { variant: Variant; active?: str
           ))}
         </nav>
         <div className="hidden md:block">
-          <Btn href={UPWORK} tone={t.cta} block={false}>
+          <Btn href={CHAT} tone={t.cta} block={false}>
             Let&rsquo;s talk
           </Btn>
         </div>
@@ -151,7 +151,7 @@ export function SiteHeader({ variant, active }: { variant: Variant; active?: str
             ))}
           </nav>
           <div className="mt-5">
-            <Btn href={UPWORK} tone={variant === "bento" ? "ink" : "lime"}>
+            <Btn href={CHAT} tone={variant === "bento" ? "ink" : "lime"}>
               Let&rsquo;s talk
             </Btn>
           </div>

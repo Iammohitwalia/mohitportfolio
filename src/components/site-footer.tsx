@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CONTACT, INTRO, NAV, UPWORK, VERSIONS, type VersionId } from "@/lib/data";
+import { CONTACT, INTRO, NAV, CHAT, VERSIONS, type VersionId } from "@/lib/data";
 import { Btn, Logo, cx } from "@/components/ui";
 
 export function SiteFooter({
@@ -39,7 +39,7 @@ export function SiteFooter({
             <span className="font-display text-[24px] font-bold leading-[1.15] md:text-[22px]">
               Tell me what you want to build.
             </span>
-            <Btn href={UPWORK} tone="lime">
+            <Btn href={CHAT} tone="lime">
               Let&rsquo;s talk
             </Btn>
           </div>

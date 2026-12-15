@@ -7,7 +7,7 @@ import {
   SERVICES,
   STATS,
   STEPS,
-  UPWORK,
+  CHAT,
 } from "@/lib/data";
 import { Btn, Eyebrow, Section } from "@/components/ui";
 import { SiteHeader } from "@/components/site-header";
@@ -98,7 +98,7 @@ function Services() {
         {SERVICES.map((s, i) => (
           <li key={s.name} className="border-t-2 border-ink last:border-b-2">
             <a
-              href={UPWORK}
+              href={CHAT}
               target="_blank"
               rel="noopener noreferrer"
               className="flex flex-wrap items-center justify-between gap-x-6 gap-y-1 py-4 text-ink no-underline transition-opacity hover:opacity-70 md:py-5"
@@ -205,7 +205,7 @@ function Cta() {
   return (
     <section id="contact" className="overflow-hidden bg-ink px-5 py-16 text-center md:px-[5%] md:py-[clamp(72px,9vw,140px)]">
       <a
-        href={UPWORK}
+        href={CHAT}
         target="_blank"
         rel="noopener noreferrer"
         className="block font-display text-[clamp(52px,15vw,240px)] font-bold uppercase leading-[0.9] tracking-[-0.05em] text-lime no-underline transition-opacity hover:opacity-80"
@@ -213,10 +213,10 @@ function Cta() {
         Let&rsquo;s talk
       </a>
       <p className="mx-auto mb-7 mt-6 max-w-[460px] text-[16px] leading-[1.55] text-mute md:text-[18px]">
-        Have a project in mind? Tell me what you want to ship. I reply on Upwork, usually the same day.
+        Have a project in mind? Tell me what you want to ship. I reply on WhatsApp, usually the same day.
       </p>
       <div className="mx-auto max-w-[360px]">
-        <Btn href={UPWORK} tone="lime">Message me on Upwork</Btn>
+        <Btn href={CHAT} tone="lime">Message me on WhatsApp</Btn>
       </div>
     </section>
   );

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { FAQ_GROUPS } from "@/lib/content";
-import { UPWORK } from "@/lib/data";
+import { CHAT } from "@/lib/data";
 import { Btn, Eyebrow, H2, Section } from "@/components/ui";
 import { FaqList, InnerPage, Mark, PageHero, StatCard } from "@/components/inner";
 
@@ -18,7 +18,7 @@ export default function Page() {
         chip="FAQ"
         title={<>Questions, <Mark>answered.</Mark></>}
         text="A few answers about how a project starts, how we work together, and the technology behind it, before we talk."
-        buttons={<><Btn href="#q0" tone="ink">Browse questions</Btn><Btn href={UPWORK} tone="outline-ink">Ask on Upwork</Btn></>}
+        buttons={<><Btn href="#q0" tone="ink">Browse questions</Btn><Btn href={CHAT} tone="outline-ink">Ask on WhatsApp</Btn></>}
         below={
           <div className="flex flex-wrap gap-3.5 md:gap-5">
             <StatCard value={String(total)} label="Answers" tone="ink" />
@@ -31,8 +31,8 @@ export default function Page() {
             <div aria-hidden="true" className="font-display text-[clamp(90px,10vw,160px)] font-bold leading-[0.8] tracking-[-0.05em]">?</div>
             <div>
               <div className="font-display text-[30px] font-bold leading-[1.1] tracking-[-0.025em] md:text-[34px]">Don&rsquo;t see your question?</div>
-              <p className="mb-5 mt-3 text-[16.5px] leading-[1.55]">Send it on Upwork. I usually reply within 24 hours.</p>
-              <Btn href={UPWORK} tone="ink">Ask on Upwork</Btn>
+              <p className="mb-5 mt-3 text-[16.5px] leading-[1.55]">Send it on WhatsApp. I usually reply within 24 hours.</p>
+              <Btn href={CHAT} tone="ink">Ask on WhatsApp</Btn>
             </div>
           </section>
         }

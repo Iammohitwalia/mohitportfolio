@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { POSTS } from "@/lib/content";
-import { UPWORK } from "@/lib/data";
+import { CHAT } from "@/lib/data";
 import { Btn, Section } from "@/components/ui";
 import { InnerPage, Mark, PageHero, StatCard } from "@/components/inner";
 import { PostsBrowser } from "@/components/posts-browser";
@@ -20,7 +20,7 @@ export default function Page() {
         chip="Blog"
         title={<>Notes from <Mark>real builds.</Mark></>}
         text="Short, practical posts on scoping, Next.js, automation, and what a freelance build looks like week to week."
-        buttons={<><Btn href="#posts" tone="ink">Browse posts</Btn><Btn href={UPWORK} tone="outline-ink">Ask a question</Btn></>}
+        buttons={<><Btn href="#posts" tone="ink">Browse posts</Btn><Btn href={CHAT} tone="outline-ink">Ask a question</Btn></>}
         below={
           <div className="flex flex-wrap gap-3.5 md:gap-5">
             <StatCard value={String(POSTS.length)} label="Posts" tone="ink" />

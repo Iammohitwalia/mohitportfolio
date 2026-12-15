@@ -13,7 +13,7 @@ export const getPost = (slug: string) => POSTS.find((p) => p.slug === slug);
 export const FAQ_GROUPS: Record<string, { q: string; a: string }[]> = {
   "Getting started": [
     { q: "What kinds of projects do you take on?", a: "Websites, online stores, web apps, and automation. That includes new builds, rebuilds, and the backend, payments, and deployment behind them." },
-    { q: "How do we get started?", a: "Send a note on Upwork with what you want to build. I reply there, and we can book a short intro call if the project is a fit." },
+    { q: "How do we get started?", a: "Send a message on WhatsApp with what you want to build. I reply there, and we can book a short intro call if the project is a fit." },
     { q: "What happens on the first call?", a: "It is about 30 minutes. We cover the product, the timeline, and what the first version needs to do. You leave with a clear next step." },
     { q: "How soon do you reply?", a: "I reply on WhatsApp or email, usually within 24 hours. If the project is a fit, the next step is a short call." },
   ],

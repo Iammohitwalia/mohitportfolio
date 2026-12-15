@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { FAQ_ABOUT } from "@/lib/content";
-import { TECH, UPWORK } from "@/lib/data";
+import { TECH, CHAT } from "@/lib/data";
 import { Btn, Eyebrow, H2, Section, cx } from "@/components/ui";
 import { Chip, FaqList, IconDot, InnerPage, SectionHead } from "@/components/inner";
 
@@ -54,7 +54,7 @@ export default function Page() {
               I&rsquo;m Mohit Walia, a full-stack developer and technical consultant building modern web applications, AI-powered platforms, and automation systems for startups and businesses worldwide.
             </p>
             <div className="mx-auto mt-7 flex max-w-[420px] flex-col justify-center gap-3 sm:max-w-none sm:flex-row">
-              <Btn href={UPWORK} tone="ink">Let&rsquo;s work together</Btn>
+              <Btn href={CHAT} tone="ink">Let&rsquo;s work together</Btn>
               <Btn href="/#projects" tone="outline-ink">View my work</Btn>
             </div>
             <ul className="m-0 mt-8 flex list-none flex-wrap justify-center gap-2.5 p-0">
@@ -156,7 +156,7 @@ export default function Page() {
       </Section>
 
       <Section id="faq" className="bg-white text-ink">
-        <SectionHead eyebrow="Questions" title="Frequently asked questions" text="A few answers before we talk. If yours is not here, send it on Upwork." />
+        <SectionHead eyebrow="Questions" title="Frequently asked questions" text="A few answers before we talk. If yours is not here, send it on WhatsApp." />
         <FaqList items={FAQ_ABOUT} />
       </Section>
     </InnerPage>

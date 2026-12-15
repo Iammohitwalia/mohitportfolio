@@ -6,13 +6,30 @@ import { useEffect } from "react";
 
 const reduced = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+let lenisInstance: Lenis | null = null;
+
 /** Smooth (inertial) scrolling for the whole site. */
 export function SmoothScroll() {
   useEffect(() => {
     if (reduced()) return;
     const lenis = new Lenis({ autoRaf: true, anchors: true, lerp: 0.1 });
-    return () => lenis.destroy();
+    lenisInstance = lenis;
+    return () => {
+      lenis.destroy();
+      lenisInstance = null;
+    };
   }, []);
+  return null;
+}
+
+/** Every page change starts at the top, unless the link points at a section (#id). */
+export function ScrollToTop() {
+  const pathname = usePathname();
+  useEffect(() => {
+    if (window.location.hash) return;
+    if (lenisInstance) lenisInstance.scrollTo(0, { immediate: true, force: true });
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  }, [pathname]);
   return null;
 }
 

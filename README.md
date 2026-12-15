@@ -110,7 +110,7 @@ scripts/
 - **Services and blog posts:** `src/content/services.json` and `src/content/posts.json`
 - **FAQ answers:** `src/lib/content.ts`
 - **Privacy and terms:** `src/content/legal.json`
-- **Upwork link, phone and email:** `UPWORK` and `CONTACT` in `src/lib/data.ts`
+- **WhatsApp chat link, phone and email:** `CHAT` and `CONTACT` in `src/lib/data.ts`
 
 ## Deployment
 
